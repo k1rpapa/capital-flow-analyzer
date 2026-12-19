@@ -1,6 +1,6 @@
 {
   "1D": {
-    "last_updated": "2026-12-19 09:29 JST",
+    "last_updated": "2026-12-19 09:54 JST",
     "market_date": "2026-12-18",
     "nodes": [
       {
@@ -168,85 +168,21 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "メガテック・IT (XLK)",
-        "value": 0.25,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "SaaS・ソフト (IGV)",
-        "value": 0.18,
-        "quality": "SHORT_COVER",
-        "quality_color": "#F59E0B",
-        "quality_label": "ショートカバー（空売りの買い戻し）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "ヘルスケア (XLV)",
-        "value": 0.15,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "生活必需品 (XLP)",
-        "value": 0.19,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "金融 (XLF)",
-        "value": 0.24,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "公益・電力インフラ (XLU)",
-        "value": 0.24,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "中小型株 (IWM)",
-        "value": 0.2,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "エネルギー (XLE)",
         "value": 0.17,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
-        "target": "メガテック・IT (XLK)",
-        "value": 0.2,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 0.16,
+        "value": 0.23,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "ヘルスケア (XLV)",
         "value": 0.15,
         "quality": "REAL_BUY",
@@ -254,7 +190,7 @@
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "生活必需品 (XLP)",
         "value": 0.24,
         "quality": "REAL_BUY",
@@ -262,7 +198,7 @@
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "金融 (XLF)",
         "value": 0.21,
         "quality": "REAL_BUY",
@@ -270,8 +206,32 @@
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "公益・電力インフラ (XLU)",
+        "value": 0.2,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "中小型株 (IWM)",
+        "value": 0.17,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "エネルギー (XLE)",
+        "value": 0.16,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "メガテック・IT (XLK)",
         "value": 0.26,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
@@ -279,7 +239,23 @@
       },
       {
         "source": "現金・短期債 (SGOV)",
-        "target": "中小型株 (IWM)",
+        "target": "SaaS・ソフト (IGV)",
+        "value": 0.2,
+        "quality": "SHORT_COVER",
+        "quality_color": "#F59E0B",
+        "quality_label": "ショートカバー（空売りの買い戻し）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "ヘルスケア (XLV)",
+        "value": 0.15,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "生活必需品 (XLP)",
         "value": 0.19,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
@@ -287,8 +263,32 @@
       },
       {
         "source": "現金・短期債 (SGOV)",
+        "target": "金融 (XLF)",
+        "value": 0.17,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "公益・電力インフラ (XLU)",
+        "value": 0.23,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "中小型株 (IWM)",
+        "value": 0.22,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
         "target": "エネルギー (XLE)",
-        "value": 0.24,
+        "value": 0.23,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -296,7 +296,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "メガテック・IT (XLK)",
-        "value": 1.23,
+        "value": 0.88,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -304,7 +304,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 1.31,
+        "value": 1.09,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -320,7 +320,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "生活必需品 (XLP)",
-        "value": 1.14,
+        "value": 0.89,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -328,7 +328,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "金融 (XLF)",
-        "value": 0.68,
+        "value": 1.08,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -336,7 +336,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 0.44,
+        "value": 0.41,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -344,7 +344,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "中小型株 (IWM)",
-        "value": 0.48,
+        "value": 0.45,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -352,7 +352,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "エネルギー (XLE)",
-        "value": 0.91,
+        "value": 0.86,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -363,8 +363,8 @@
         "name": "半導体・AI",
         "price_change": -0.03,
         "oi_change": 3.3,
-        "iv_change": 0.0,
-        "short_vol_ratio": 59.1,
+        "iv_change": 1.7,
+        "short_vol_ratio": 50.5,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -379,9 +379,9 @@
       "XLK": {
         "name": "メガテック・IT",
         "price_change": 1.69,
-        "oi_change": 2.5,
-        "iv_change": -1.4,
-        "short_vol_ratio": 43.6,
+        "oi_change": 3.4,
+        "iv_change": 0.8,
+        "short_vol_ratio": 49.3,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -396,9 +396,9 @@
       "IGV": {
         "name": "SaaS・ソフト",
         "price_change": 3.19,
-        "oi_change": -2.3,
-        "iv_change": 2.9,
-        "short_vol_ratio": 45.7,
+        "oi_change": -0.4,
+        "iv_change": 3.1,
+        "short_vol_ratio": 43.0,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -414,9 +414,9 @@
       "XLV": {
         "name": "ヘルスケア",
         "price_change": 0.13,
-        "oi_change": 2.2,
-        "iv_change": 0.2,
-        "short_vol_ratio": 48.3,
+        "oi_change": 3.0,
+        "iv_change": 1.3,
+        "short_vol_ratio": 37.1,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -432,8 +432,8 @@
         "name": "生活必需品",
         "price_change": 1.27,
         "oi_change": 1.2,
-        "iv_change": -1.0,
-        "short_vol_ratio": 37.4,
+        "iv_change": -1.5,
+        "short_vol_ratio": 36.4,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -448,9 +448,9 @@
       "XLF": {
         "name": "金融",
         "price_change": 1.22,
-        "oi_change": 1.0,
-        "iv_change": -1.2,
-        "short_vol_ratio": 49.4,
+        "oi_change": 2.4,
+        "iv_change": -1.0,
+        "short_vol_ratio": 42.3,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -465,9 +465,9 @@
       "XLU": {
         "name": "公益・電力インフラ",
         "price_change": 0.59,
-        "oi_change": 2.0,
-        "iv_change": -0.4,
-        "short_vol_ratio": 46.9,
+        "oi_change": 2.1,
+        "iv_change": -1.0,
+        "short_vol_ratio": 44.0,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -482,9 +482,9 @@
       "IWM": {
         "name": "中小型株",
         "price_change": 0.71,
-        "oi_change": 0.7,
-        "iv_change": 1.0,
-        "short_vol_ratio": 48.4,
+        "oi_change": 1.2,
+        "iv_change": 0.2,
+        "short_vol_ratio": 41.0,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -496,8 +496,8 @@
       "XLE": {
         "name": "エネルギー",
         "price_change": 2.32,
-        "oi_change": 1.9,
-        "iv_change": 0.4,
+        "oi_change": 2.6,
+        "iv_change": -0.2,
         "short_vol_ratio": 35.3,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
@@ -512,9 +512,9 @@
       "TLT": {
         "name": "米国20年超国債",
         "price_change": -0.3,
-        "oi_change": 3.1,
-        "iv_change": 0.6,
-        "short_vol_ratio": 45.9,
+        "oi_change": 1.8,
+        "iv_change": 0.8,
+        "short_vol_ratio": 57.0,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -526,9 +526,9 @@
       "SGOV": {
         "name": "現金・短期債",
         "price_change": -0.29,
-        "oi_change": 2.1,
-        "iv_change": 1.8,
-        "short_vol_ratio": 52.9,
+        "oi_change": 1.2,
+        "iv_change": 1.7,
+        "short_vol_ratio": 51.7,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -540,9 +540,9 @@
       "GLD": {
         "name": "金 (Gold)",
         "price_change": -1.53,
-        "oi_change": -1.9,
-        "iv_change": 1.6,
-        "short_vol_ratio": 50.0,
+        "oi_change": -2.6,
+        "iv_change": 1.4,
+        "short_vol_ratio": 53.6,
         "quality": "LONG_UNWIND",
         "quality_label": "ロング投げ売り・利確",
         "quality_color": "#F97316",
@@ -555,109 +555,109 @@
     "stock_details": {
       "NVDA": {
         "sector": "XLK",
-        "price_change": 2.5,
-        "oi_change": 3.2,
-        "iv_change": -0.9,
-        "short_vol_ratio": 45.6,
+        "price_change": 2.93,
+        "oi_change": 3.0,
+        "iv_change": 1.2,
+        "short_vol_ratio": 50.8,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "AVGO": {
         "sector": "XLK",
         "price_change": 0.51,
-        "oi_change": 2.7,
-        "iv_change": -2.1,
-        "short_vol_ratio": 45.4,
+        "oi_change": 4.0,
+        "iv_change": 1.7,
+        "short_vol_ratio": 48.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "AMD": {
         "sector": "SOXX",
         "price_change": 1.12,
-        "oi_change": 3.4,
-        "iv_change": -0.7,
-        "short_vol_ratio": 58.6,
-        "quality": "REAL_BUY",
-        "quality_label": "本物ロング"
+        "oi_change": 2.5,
+        "iv_change": 2.5,
+        "short_vol_ratio": 50.1,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
       },
       "TSM": {
         "sector": "SOXX",
         "price_change": -0.56,
-        "oi_change": 4.0,
-        "iv_change": -0.5,
-        "short_vol_ratio": 60.5,
+        "oi_change": 2.4,
+        "iv_change": 0.9,
+        "short_vol_ratio": 49.4,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "AAPL": {
         "sector": "XLK",
         "price_change": 2.75,
-        "oi_change": 1.7,
-        "iv_change": -0.9,
-        "short_vol_ratio": 43.3,
+        "oi_change": 3.6,
+        "iv_change": 0.8,
+        "short_vol_ratio": 50.2,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "MSFT": {
         "sector": "XLK",
         "price_change": 2.95,
-        "oi_change": 1.8,
-        "iv_change": -0.9,
-        "short_vol_ratio": 42.5,
+        "oi_change": 3.2,
+        "iv_change": 1.1,
+        "short_vol_ratio": 49.9,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "CRM": {
         "sector": "IGV",
         "price_change": -0.99,
-        "oi_change": -2.5,
-        "iv_change": 2.8,
-        "short_vol_ratio": 46.9,
+        "oi_change": 0.0,
+        "iv_change": 3.5,
+        "short_vol_ratio": 41.9,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "WDAY": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -1.8,
-        "iv_change": 3.6,
-        "short_vol_ratio": 45.6,
+        "oi_change": -0.5,
+        "iv_change": 2.1,
+        "short_vol_ratio": 42.5,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "DDOG": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -1.8,
-        "iv_change": 3.5,
-        "short_vol_ratio": 46.6,
+        "oi_change": -0.4,
+        "iv_change": 4.1,
+        "short_vol_ratio": 44.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "NET": {
         "sector": "IGV",
         "price_change": 2.4,
-        "oi_change": -1.6,
-        "iv_change": 3.2,
-        "short_vol_ratio": 45.6,
+        "oi_change": -0.5,
+        "iv_change": 2.3,
+        "short_vol_ratio": 42.8,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "TEAM": {
         "sector": "IGV",
         "price_change": -0.97,
-        "oi_change": -2.5,
-        "iv_change": 2.7,
-        "short_vol_ratio": 46.6,
+        "oi_change": -1.4,
+        "iv_change": 3.1,
+        "short_vol_ratio": 41.3,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "LLY": {
         "sector": "XLV",
         "price_change": -0.75,
-        "oi_change": 2.2,
-        "iv_change": -0.1,
-        "short_vol_ratio": 47.5,
+        "oi_change": 2.8,
+        "iv_change": 1.0,
+        "short_vol_ratio": 38.3,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
@@ -665,43 +665,43 @@
         "sector": "XLV",
         "price_change": -0.54,
         "oi_change": 2.1,
-        "iv_change": 1.0,
-        "short_vol_ratio": 48.0,
+        "iv_change": 1.7,
+        "short_vol_ratio": 36.7,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "JNJ": {
         "sector": "XLV",
         "price_change": 0.47,
-        "oi_change": 1.6,
-        "iv_change": 1.1,
-        "short_vol_ratio": 49.4,
-        "quality": "REAL_BUY",
-        "quality_label": "本物ロング"
+        "oi_change": 3.0,
+        "iv_change": 2.2,
+        "short_vol_ratio": 38.7,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
       },
       "PFE": {
         "sector": "XLV",
         "price_change": -0.85,
-        "oi_change": 2.8,
-        "iv_change": 0.5,
-        "short_vol_ratio": 46.8,
+        "oi_change": 3.2,
+        "iv_change": 0.6,
+        "short_vol_ratio": 38.4,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "PG": {
         "sector": "XLP",
         "price_change": 1.38,
-        "oi_change": 1.3,
-        "iv_change": -0.8,
-        "short_vol_ratio": 35.5,
+        "oi_change": 0.4,
+        "iv_change": -2.4,
+        "short_vol_ratio": 37.9,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "COST": {
         "sector": "XLP",
         "price_change": 2.09,
-        "oi_change": 1.9,
-        "iv_change": -1.3,
+        "oi_change": 0.5,
+        "iv_change": -1.9,
         "short_vol_ratio": 35.7,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
@@ -709,176 +709,176 @@
       "KO": {
         "sector": "XLP",
         "price_change": 0.64,
-        "oi_change": 1.7,
-        "iv_change": -1.5,
-        "short_vol_ratio": 36.5,
+        "oi_change": 2.2,
+        "iv_change": -1.8,
+        "short_vol_ratio": 35.6,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "PEP": {
         "sector": "XLP",
         "price_change": 2.13,
-        "oi_change": 0.7,
-        "iv_change": -1.7,
-        "short_vol_ratio": 39.2,
+        "oi_change": 1.2,
+        "iv_change": -1.1,
+        "short_vol_ratio": 38.3,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "JPM": {
         "sector": "XLF",
         "price_change": 1.11,
-        "oi_change": 1.7,
-        "iv_change": -0.3,
-        "short_vol_ratio": 48.4,
+        "oi_change": 3.2,
+        "iv_change": -1.0,
+        "short_vol_ratio": 41.5,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "BAC": {
         "sector": "XLF",
         "price_change": 0.98,
-        "oi_change": 0.8,
-        "iv_change": -2.0,
-        "short_vol_ratio": 49.1,
+        "oi_change": 1.7,
+        "iv_change": -1.0,
+        "short_vol_ratio": 43.2,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "BRK.B": {
         "sector": "XLF",
         "price_change": 1.69,
-        "oi_change": 1.8,
-        "iv_change": -0.4,
-        "short_vol_ratio": 47.8,
+        "oi_change": 2.6,
+        "iv_change": -1.3,
+        "short_vol_ratio": 42.9,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "C": {
         "sector": "XLF",
         "price_change": 2.0,
-        "oi_change": 0.4,
-        "iv_change": -1.9,
-        "short_vol_ratio": 50.9,
+        "oi_change": 1.7,
+        "iv_change": -1.1,
+        "short_vol_ratio": 40.7,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "NEE": {
         "sector": "XLU",
         "price_change": 1.12,
-        "oi_change": 1.1,
-        "iv_change": -0.6,
-        "short_vol_ratio": 48.1,
+        "oi_change": 2.4,
+        "iv_change": -0.8,
+        "short_vol_ratio": 44.5,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "CEG": {
         "sector": "XLU",
         "price_change": 2.1,
-        "oi_change": 1.9,
-        "iv_change": 0.3,
-        "short_vol_ratio": 47.7,
+        "oi_change": 2.1,
+        "iv_change": -1.9,
+        "short_vol_ratio": 45.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "DUK": {
         "sector": "XLU",
         "price_change": 0.16,
-        "oi_change": 1.5,
-        "iv_change": -0.0,
-        "short_vol_ratio": 48.5,
+        "oi_change": 1.6,
+        "iv_change": -0.7,
+        "short_vol_ratio": 42.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "AEP": {
         "sector": "XLU",
         "price_change": 0.37,
-        "oi_change": 2.5,
-        "iv_change": -0.9,
-        "short_vol_ratio": 48.9,
+        "oi_change": 3.0,
+        "iv_change": -0.3,
+        "short_vol_ratio": 42.9,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "IWM": {
         "sector": "IWM",
         "price_change": 0.71,
-        "oi_change": 0.6,
-        "iv_change": 0.6,
-        "short_vol_ratio": 50.4,
+        "oi_change": 0.5,
+        "iv_change": -0.6,
+        "short_vol_ratio": 41.0,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "XOM": {
         "sector": "XLE",
         "price_change": 2.78,
-        "oi_change": 2.2,
-        "iv_change": 0.8,
-        "short_vol_ratio": 34.4,
+        "oi_change": 3.3,
+        "iv_change": 0.2,
+        "short_vol_ratio": 36.8,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "CVX": {
         "sector": "XLE",
         "price_change": 1.95,
-        "oi_change": 1.3,
-        "iv_change": 0.6,
-        "short_vol_ratio": 34.6,
+        "oi_change": 2.3,
+        "iv_change": 0.2,
+        "short_vol_ratio": 34.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "COP": {
         "sector": "XLE",
         "price_change": 2.16,
-        "oi_change": 1.0,
-        "iv_change": -0.3,
-        "short_vol_ratio": 36.4,
+        "oi_change": 1.9,
+        "iv_change": -0.4,
+        "short_vol_ratio": 35.7,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "TLT": {
         "sector": "TLT",
         "price_change": -0.3,
-        "oi_change": 3.1,
-        "iv_change": -0.1,
-        "short_vol_ratio": 46.1,
+        "oi_change": 1.8,
+        "iv_change": 1.4,
+        "short_vol_ratio": 56.4,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "SGOV": {
         "sector": "SGOV",
         "price_change": -0.29,
-        "oi_change": 2.6,
-        "iv_change": 2.8,
-        "short_vol_ratio": 52.6,
+        "oi_change": 1.8,
+        "iv_change": 2.0,
+        "short_vol_ratio": 51.8,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "GLD": {
         "sector": "GLD",
         "price_change": -1.53,
-        "oi_change": -2.9,
-        "iv_change": 2.0,
-        "short_vol_ratio": 51.3,
+        "oi_change": -2.5,
+        "iv_change": 1.6,
+        "short_vol_ratio": 53.7,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       }
     },
-    "ai_summary": "マスター、本日の相場動向を全般俯瞰したぜ。\n本日は【金 (Gold) (GLD: -1.53%)】などから資金流出が確認されている！\n一方、急騰している【SaaS・ソフト (IGV: +3.19%, 建玉OI: -2.3% )】の買いの質は【ショートカバー（空売りの買い戻し）】だ。\nSaaS・ソフト などの急伸は建玉(OI)の減少を伴う空売りの買い戻し（ショートカバー）の傾向が強い。安易な飛びつき買いには注意が必要だ！",
+    "ai_summary": "マスター、本日の相場動向を全般俯瞰したぜ。\n本日は【金 (Gold) (GLD: -1.53%)】などから資金流出が確認されている！\n一方、急騰している【SaaS・ソフト (IGV: +3.19%, 建玉OI: -0.4% )】の買いの質は【ショートカバー（空売りの買い戻し）】だ。\nSaaS・ソフト などの急伸は建玉(OI)の減少を伴う空売りの買い戻し（ショートカバー）の傾向が強い。安易な飛びつき買いには注意が必要だ！",
     "sector_ai_summaries": {
       "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.03% と軟調な中、建玉(OI)が +3.3% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +1.69% に対し、建玉(OI)が +2.5% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +3.19% と跳ね上がっているが、建玉(OI)が -2.3% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +0.13% に対し、建玉(OI)が +2.2% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +1.69% に対し、建玉(OI)が +3.4% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +3.19% と跳ね上がっているが、建玉(OI)が -0.4% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +0.13% に対し、建玉(OI)が +3.0% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
       "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +1.27% に対し、建玉(OI)が +1.2% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +1.22% に対し、建玉(OI)が +1.0% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +0.59% に対し、建玉(OI)が +2.0% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +0.71% に対し、建玉(OI)が +0.7% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +2.32% に対し、建玉(OI)が +1.9% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n本日は -0.3% と軟調な中、建玉(OI)が +3.1% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n本日は -0.29% と軟調な中、建玉(OI)が +2.1% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -1.53% の下落に伴い建玉(OI)も -1.9% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
+      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +1.22% に対し、建玉(OI)が +2.4% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +0.59% に対し、建玉(OI)が +2.1% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +0.71% に対し、建玉(OI)が +1.2% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +2.32% に対し、建玉(OI)が +2.6% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n本日は -0.3% と軟調な中、建玉(OI)が +1.8% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n本日は -0.29% と軟調な中、建玉(OI)が +1.2% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -1.53% の下落に伴い建玉(OI)も -2.6% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
     },
     "sector_news": {
       "SOXX": [
         {
-          "title": "チップ株の反発により、市場はジェットコースターのような週を終えた",
+          "title": "チップ株の回復により、市場はジェットコースターの週を終えた",
           "original_title": "Markets close out a roller-coaster week as chip stocks rebound",
           "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
           "publisher": "Yahoo Finance Video"
@@ -916,7 +916,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "セクター最新情報: ハイテク株は金曜午後に上昇",
+          "title": "セクター最新情報: 金曜午後、ハイテク株が上昇",
           "original_title": "Sector Update: Tech Stocks Rise Friday Afternoon",
           "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html",
           "publisher": "MT Newswires"
@@ -966,7 +966,7 @@
           "publisher": "Investing.com"
         },
         {
-          "title": "AI サイバー攻撃の需要を最もよく捕捉できるのは、ソフトウェアエクスポージャを持つどのファンドですか?",
+          "title": "AI サイバー攻撃の需要を最もよく捕らえられるのは、ソフトウェアエクスポージャを持つどのファンドでしょうか?",
           "original_title": "Which Funds With Software Exposure Best Capture AI Cyberattack Demand?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/funds-software-exposure-best-capture-130810497.html",
           "publisher": "Simply Wall St."
@@ -1038,7 +1038,7 @@
       ],
       "XLF": [
         {
-          "title": "セクター最新情報: 午後遅くに金融株が上昇",
+          "title": "セクター最新情報：午後遅くに金融株が上昇",
           "original_title": "Sector Update: Financial Stocks Advance Late Afternoon",
           "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210055626.html",
           "publisher": "MT Newswires"
@@ -1062,7 +1062,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "XLFの6銀行は100万ドル当たり19万1000ドルの費用がかかる可能性がある",
+          "title": "XLFの6銀行は100万ドル当たり19万1000ドルのコストがかかる可能性がある",
           "original_title": "XLF's Six Banks Could Cost $191,000 Per $1 Million",
           "link": "https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18",
           "publisher": "Trefis"
@@ -1152,7 +1152,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "2026 年に最高のパフォーマンスを発揮するセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
+          "title": "2026 年の最もパフォーマンスの高いセクターはこのセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
           "original_title": "It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?",
           "link": "https://www.fool.com/investing/2026/12/18/it-looks-like-this-will-be-the-best-performing-sector-of-2026-can-it-continue-to-outperform/",
           "publisher": "Motley Fool"
@@ -1190,7 +1190,7 @@
           "publisher": "Barrons.com"
         },
         {
-          "title": "Coinbase、11のiShares ETFに関連付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに設定",
+          "title": "Coinbase、11のiShares ETFに紐付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに",
           "original_title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
           "link": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/",
           "publisher": "Unchained"
@@ -1198,7 +1198,7 @@
       ],
       "SGOV": [
         {
-          "title": "離婚調停で61歳の彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
+          "title": "離婚調停で61歳になった彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
           "original_title": "Her Divorce Settlement Left Her $450,000 at 61. Turning It Into a Monthly Check Comes Down to Three Choices",
           "link": "https://247wallst.com/personal-finance/2026/12/18/her-divorce-settlement-left-her-450000-at-61-turning-it-into-a-monthly-check-comes-down-to-three-choices/",
           "publisher": "24/7 Wall St."
@@ -1210,15 +1210,15 @@
           "publisher": "Trefis"
         },
         {
-          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
-          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
-          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
           "title": "62 歳または 70 歳の社会保障: 誰が待つべきですか?",
           "original_title": "Social Security At 62 Or 70: Who Should Wait?",
           "link": "https://www.trefis.com/stock/sgov/articles/635571/social-security-at-62-67-or-70-which-check-should-you-take/2026-12-18",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
+          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
+          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
           "publisher": "Trefis"
         },
         {
@@ -1236,7 +1236,7 @@
           "publisher": "24/7 Wall St."
         },
         {
-          "title": "利上げオッズが85％に達し、金の回復が鈍化",
+          "title": "利上げオッズが85%に達し、金の回復が鈍化",
           "original_title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
           "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html",
           "publisher": "GuruFocus.com"
@@ -1263,7 +1263,7 @@
     }
   },
   "1W": {
-    "last_updated": "2026-12-19 09:29 JST",
+    "last_updated": "2026-12-19 09:54 JST",
     "market_date": "2026-12-18",
     "nodes": [
       {
@@ -1367,7 +1367,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "メガテック・IT (XLK)",
-        "value": 0.23,
+        "value": 0.21,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1375,7 +1375,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 0.15,
+        "value": 0.24,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1383,7 +1383,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "ヘルスケア (XLV)",
-        "value": 0.19,
+        "value": 0.21,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1391,6 +1391,14 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "生活必需品 (XLP)",
+        "value": 0.21,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "半導体・AI (SOXX)",
+        "target": "金融 (XLF)",
         "value": 0.25,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
@@ -1398,16 +1406,8 @@
       },
       {
         "source": "半導体・AI (SOXX)",
-        "target": "金融 (XLF)",
-        "value": 0.15,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 0.17,
+        "value": 0.16,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1415,7 +1415,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "中小型株 (IWM)",
-        "value": 0.18,
+        "value": 0.24,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1423,7 +1423,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "エネルギー (XLE)",
-        "value": 0.24,
+        "value": 0.17,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1431,7 +1431,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "メガテック・IT (XLK)",
-        "value": 0.95,
+        "value": 0.89,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1439,7 +1439,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 1.31,
+        "value": 1.33,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1447,7 +1447,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "ヘルスケア (XLV)",
-        "value": 0.44,
+        "value": 0.35,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1455,30 +1455,6 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "生活必需品 (XLP)",
-        "value": 1.01,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "金融 (XLF)",
-        "value": 0.98,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "公益・電力インフラ (XLU)",
-        "value": 0.83,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "中小型株 (IWM)",
         "value": 1.14,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
@@ -1486,8 +1462,32 @@
       },
       {
         "source": "米国20年超国債 (TLT)",
+        "target": "金融 (XLF)",
+        "value": 1.36,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "公益・電力インフラ (XLU)",
+        "value": 0.88,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "中小型株 (IWM)",
+        "value": 1.34,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
         "target": "エネルギー (XLE)",
-        "value": 0.91,
+        "value": 1.04,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1495,7 +1495,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "メガテック・IT (XLK)",
-        "value": 1.01,
+        "value": 0.98,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1503,7 +1503,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 1.21,
+        "value": 1.24,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1511,7 +1511,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "ヘルスケア (XLV)",
-        "value": 0.41,
+        "value": 0.36,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1519,7 +1519,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "生活必需品 (XLP)",
-        "value": 1.18,
+        "value": 1.2,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1527,14 +1527,6 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "金融 (XLF)",
-        "value": 0.89,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "現金・短期債 (SGOV)",
-        "target": "公益・電力インフラ (XLU)",
         "value": 1.23,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
@@ -1542,8 +1534,16 @@
       },
       {
         "source": "現金・短期債 (SGOV)",
+        "target": "公益・電力インフラ (XLU)",
+        "value": 1.07,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
         "target": "中小型株 (IWM)",
-        "value": 1.3,
+        "value": 1.19,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1551,7 +1551,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "エネルギー (XLE)",
-        "value": 0.92,
+        "value": 0.88,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1559,7 +1559,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "メガテック・IT (XLK)",
-        "value": 5.45,
+        "value": 4.97,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1567,7 +1567,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 4.51,
+        "value": 4.57,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1575,7 +1575,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "ヘルスケア (XLV)",
-        "value": 0.5,
+        "value": 0.56,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1583,7 +1583,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "生活必需品 (XLP)",
-        "value": 4.02,
+        "value": 5.25,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1591,7 +1591,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "金融 (XLF)",
-        "value": 3.94,
+        "value": 3.59,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1599,7 +1599,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 2.25,
+        "value": 1.8,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -1615,7 +1615,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "エネルギー (XLE)",
-        "value": 5.28,
+        "value": 6.4,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -1625,9 +1625,9 @@
       "SOXX": {
         "name": "半導体・AI",
         "price_change": -0.05,
-        "oi_change": 2.7,
-        "iv_change": 0.4,
-        "short_vol_ratio": 49.2,
+        "oi_change": 1.8,
+        "iv_change": 3.2,
+        "short_vol_ratio": 51.2,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -1642,9 +1642,9 @@
       "XLK": {
         "name": "メガテック・IT",
         "price_change": 3.04,
-        "oi_change": -3.9,
-        "iv_change": 3.5,
-        "short_vol_ratio": 48.7,
+        "oi_change": -1.9,
+        "iv_change": 3.0,
+        "short_vol_ratio": 40.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -1659,9 +1659,9 @@
       "IGV": {
         "name": "SaaS・ソフト",
         "price_change": 5.74,
-        "oi_change": -3.9,
-        "iv_change": 4.2,
-        "short_vol_ratio": 37.5,
+        "oi_change": -2.3,
+        "iv_change": 3.8,
+        "short_vol_ratio": 36.1,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -1677,9 +1677,9 @@
       "XLV": {
         "name": "ヘルスケア",
         "price_change": 0.23,
-        "oi_change": 1.9,
-        "iv_change": 0.1,
-        "short_vol_ratio": 49.3,
+        "oi_change": 0.6,
+        "iv_change": -0.0,
+        "short_vol_ratio": 44.1,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -1694,9 +1694,9 @@
       "XLP": {
         "name": "生活必需品",
         "price_change": 2.29,
-        "oi_change": 3.0,
-        "iv_change": 1.1,
-        "short_vol_ratio": 35.4,
+        "oi_change": 3.3,
+        "iv_change": -0.6,
+        "short_vol_ratio": 39.0,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -1711,9 +1711,9 @@
       "XLF": {
         "name": "金融",
         "price_change": 2.2,
-        "oi_change": 2.8,
-        "iv_change": -0.8,
-        "short_vol_ratio": 39.7,
+        "oi_change": 3.1,
+        "iv_change": 1.1,
+        "short_vol_ratio": 40.6,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -1728,9 +1728,9 @@
       "XLU": {
         "name": "公益・電力インフラ",
         "price_change": 1.06,
-        "oi_change": 1.8,
-        "iv_change": -1.3,
-        "short_vol_ratio": 48.4,
+        "oi_change": 1.7,
+        "iv_change": -0.8,
+        "short_vol_ratio": 41.7,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -1745,9 +1745,9 @@
       "IWM": {
         "name": "中小型株",
         "price_change": 1.28,
-        "oi_change": 2.3,
-        "iv_change": -0.1,
-        "short_vol_ratio": 46.6,
+        "oi_change": 3.2,
+        "iv_change": 0.4,
+        "short_vol_ratio": 38.4,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -1759,9 +1759,9 @@
       "XLE": {
         "name": "エネルギー",
         "price_change": 4.18,
-        "oi_change": -2.0,
-        "iv_change": 3.1,
-        "short_vol_ratio": 42.3,
+        "oi_change": -0.7,
+        "iv_change": 3.3,
+        "short_vol_ratio": 37.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -1775,9 +1775,9 @@
       "TLT": {
         "name": "米国20年超国債",
         "price_change": -0.54,
-        "oi_change": 2.0,
-        "iv_change": 1.8,
-        "short_vol_ratio": 45.6,
+        "oi_change": 1.1,
+        "iv_change": 1.7,
+        "short_vol_ratio": 47.5,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -1789,9 +1789,9 @@
       "SGOV": {
         "name": "現金・短期債",
         "price_change": -0.52,
-        "oi_change": 2.9,
-        "iv_change": -0.3,
-        "short_vol_ratio": 47.8,
+        "oi_change": 2.4,
+        "iv_change": 3.0,
+        "short_vol_ratio": 52.4,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -1803,9 +1803,9 @@
       "GLD": {
         "name": "金 (Gold)",
         "price_change": -2.75,
-        "oi_change": -1.5,
-        "iv_change": 1.4,
-        "short_vol_ratio": 49.2,
+        "oi_change": -1.9,
+        "iv_change": 2.9,
+        "short_vol_ratio": 59.9,
         "quality": "LONG_UNWIND",
         "quality_label": "ロング投げ売り・利確",
         "quality_color": "#F97316",
@@ -1818,136 +1818,136 @@
     "stock_details": {
       "NVDA": {
         "sector": "XLK",
-        "price_change": 2.5,
-        "oi_change": -4.1,
-        "iv_change": 3.4,
-        "short_vol_ratio": 48.4,
+        "price_change": 2.93,
+        "oi_change": -2.0,
+        "iv_change": 2.6,
+        "short_vol_ratio": 42.5,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AVGO": {
         "sector": "XLK",
         "price_change": 0.51,
-        "oi_change": -4.9,
-        "iv_change": 3.4,
-        "short_vol_ratio": 48.6,
+        "oi_change": -1.4,
+        "iv_change": 3.5,
+        "short_vol_ratio": 41.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AMD": {
         "sector": "SOXX",
         "price_change": 1.12,
-        "oi_change": 3.1,
-        "iv_change": 0.4,
-        "short_vol_ratio": 48.0,
-        "quality": "REAL_BUY",
-        "quality_label": "本物ロング"
+        "oi_change": 2.4,
+        "iv_change": 3.9,
+        "short_vol_ratio": 51.4,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
       },
       "TSM": {
         "sector": "SOXX",
         "price_change": -0.56,
-        "oi_change": 2.7,
-        "iv_change": 0.6,
-        "short_vol_ratio": 49.1,
+        "oi_change": 1.7,
+        "iv_change": 3.1,
+        "short_vol_ratio": 51.0,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "AAPL": {
         "sector": "XLK",
         "price_change": 2.75,
-        "oi_change": -3.3,
-        "iv_change": 3.9,
-        "short_vol_ratio": 46.8,
+        "oi_change": -2.2,
+        "iv_change": 2.1,
+        "short_vol_ratio": 41.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "MSFT": {
         "sector": "XLK",
         "price_change": 2.95,
-        "oi_change": -4.8,
-        "iv_change": 3.0,
-        "short_vol_ratio": 49.2,
+        "oi_change": -2.5,
+        "iv_change": 3.9,
+        "short_vol_ratio": 41.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CRM": {
         "sector": "IGV",
         "price_change": -0.99,
-        "oi_change": -3.3,
-        "iv_change": 3.9,
-        "short_vol_ratio": 39.0,
+        "oi_change": -2.4,
+        "iv_change": 3.5,
+        "short_vol_ratio": 34.1,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "WDAY": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -4.2,
-        "iv_change": 3.6,
-        "short_vol_ratio": 36.6,
+        "oi_change": -3.2,
+        "iv_change": 4.1,
+        "short_vol_ratio": 34.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "DDOG": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -4.2,
-        "iv_change": 4.9,
-        "short_vol_ratio": 39.4,
+        "oi_change": -1.9,
+        "iv_change": 3.0,
+        "short_vol_ratio": 36.0,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "NET": {
         "sector": "IGV",
         "price_change": 2.4,
-        "oi_change": -4.2,
-        "iv_change": 4.7,
-        "short_vol_ratio": 37.8,
+        "oi_change": -2.4,
+        "iv_change": 3.8,
+        "short_vol_ratio": 36.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "TEAM": {
         "sector": "IGV",
         "price_change": -0.97,
-        "oi_change": -4.7,
-        "iv_change": 3.5,
-        "short_vol_ratio": 38.3,
+        "oi_change": -1.8,
+        "iv_change": 4.1,
+        "short_vol_ratio": 35.8,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "LLY": {
         "sector": "XLV",
         "price_change": -0.75,
-        "oi_change": 2.7,
-        "iv_change": 0.8,
-        "short_vol_ratio": 50.5,
+        "oi_change": 1.1,
+        "iv_change": -0.1,
+        "short_vol_ratio": 45.0,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "UNH": {
         "sector": "XLV",
         "price_change": -0.54,
-        "oi_change": 2.6,
-        "iv_change": 0.2,
-        "short_vol_ratio": 49.6,
+        "oi_change": 0.2,
+        "iv_change": -0.7,
+        "short_vol_ratio": 45.6,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "JNJ": {
         "sector": "XLV",
         "price_change": 0.47,
-        "oi_change": 2.1,
-        "iv_change": -0.7,
-        "short_vol_ratio": 50.2,
+        "oi_change": 0.3,
+        "iv_change": -0.1,
+        "short_vol_ratio": 45.8,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "PFE": {
         "sector": "XLV",
         "price_change": -0.85,
-        "oi_change": 1.2,
-        "iv_change": -0.8,
-        "short_vol_ratio": 49.1,
+        "oi_change": 1.6,
+        "iv_change": -0.5,
+        "short_vol_ratio": 45.9,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
@@ -1955,52 +1955,52 @@
         "sector": "XLP",
         "price_change": 1.38,
         "oi_change": 3.1,
-        "iv_change": 0.3,
-        "short_vol_ratio": 35.5,
+        "iv_change": -1.0,
+        "short_vol_ratio": 38.7,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "COST": {
         "sector": "XLP",
         "price_change": 2.09,
-        "oi_change": 2.5,
-        "iv_change": 1.1,
-        "short_vol_ratio": 35.1,
+        "oi_change": 3.9,
+        "iv_change": -1.5,
+        "short_vol_ratio": 39.3,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "KO": {
         "sector": "XLP",
         "price_change": 0.64,
-        "oi_change": 3.4,
-        "iv_change": 1.5,
-        "short_vol_ratio": 34.5,
+        "oi_change": 3.1,
+        "iv_change": 0.3,
+        "short_vol_ratio": 40.3,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "PEP": {
         "sector": "XLP",
         "price_change": 2.13,
-        "oi_change": 3.8,
-        "iv_change": 1.5,
-        "short_vol_ratio": 33.4,
+        "oi_change": 2.6,
+        "iv_change": -0.6,
+        "short_vol_ratio": 37.2,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "JPM": {
         "sector": "XLF",
         "price_change": 1.11,
-        "oi_change": 2.4,
-        "iv_change": 0.1,
-        "short_vol_ratio": 39.0,
+        "oi_change": 3.0,
+        "iv_change": 1.6,
+        "short_vol_ratio": 41.7,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "BAC": {
         "sector": "XLF",
         "price_change": 0.98,
-        "oi_change": 3.3,
-        "iv_change": 0.1,
+        "oi_change": 3.7,
+        "iv_change": 1.1,
         "short_vol_ratio": 39.8,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
@@ -2008,140 +2008,140 @@
       "BRK.B": {
         "sector": "XLF",
         "price_change": 1.69,
-        "oi_change": 1.8,
-        "iv_change": -1.8,
-        "short_vol_ratio": 39.3,
+        "oi_change": 2.9,
+        "iv_change": 1.1,
+        "short_vol_ratio": 41.4,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "C": {
         "sector": "XLF",
         "price_change": 2.0,
-        "oi_change": 3.5,
-        "iv_change": -0.0,
-        "short_vol_ratio": 41.1,
+        "oi_change": 2.3,
+        "iv_change": 0.3,
+        "short_vol_ratio": 38.7,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "NEE": {
         "sector": "XLU",
         "price_change": 1.12,
-        "oi_change": 2.5,
+        "oi_change": 2.6,
         "iv_change": -1.8,
-        "short_vol_ratio": 49.8,
+        "short_vol_ratio": 42.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "CEG": {
         "sector": "XLU",
         "price_change": 2.1,
-        "oi_change": 2.8,
-        "iv_change": -1.5,
-        "short_vol_ratio": 46.9,
+        "oi_change": 1.5,
+        "iv_change": -0.8,
+        "short_vol_ratio": 43.2,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "DUK": {
         "sector": "XLU",
         "price_change": 0.16,
-        "oi_change": 2.8,
-        "iv_change": -0.9,
-        "short_vol_ratio": 47.3,
+        "oi_change": 1.1,
+        "iv_change": -1.7,
+        "short_vol_ratio": 41.8,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "AEP": {
         "sector": "XLU",
         "price_change": 0.37,
-        "oi_change": 2.2,
-        "iv_change": -0.5,
-        "short_vol_ratio": 48.1,
+        "oi_change": 1.1,
+        "iv_change": -1.7,
+        "short_vol_ratio": 39.9,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "IWM": {
         "sector": "IWM",
         "price_change": 0.71,
-        "oi_change": 1.4,
-        "iv_change": -0.1,
-        "short_vol_ratio": 46.0,
+        "oi_change": 3.0,
+        "iv_change": 0.8,
+        "short_vol_ratio": 38.3,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "XOM": {
         "sector": "XLE",
         "price_change": 2.78,
-        "oi_change": -1.7,
-        "iv_change": 2.2,
-        "short_vol_ratio": 42.4,
+        "oi_change": -1.0,
+        "iv_change": 2.8,
+        "short_vol_ratio": 37.1,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CVX": {
         "sector": "XLE",
         "price_change": 1.95,
-        "oi_change": -1.8,
-        "iv_change": 3.2,
-        "short_vol_ratio": 43.3,
+        "oi_change": -0.3,
+        "iv_change": 3.4,
+        "short_vol_ratio": 39.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "COP": {
         "sector": "XLE",
         "price_change": 2.16,
-        "oi_change": -2.8,
-        "iv_change": 3.4,
-        "short_vol_ratio": 40.8,
+        "oi_change": -0.5,
+        "iv_change": 4.0,
+        "short_vol_ratio": 36.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "TLT": {
         "sector": "TLT",
         "price_change": -0.3,
-        "oi_change": 2.3,
-        "iv_change": 1.3,
-        "short_vol_ratio": 46.5,
+        "oi_change": 0.9,
+        "iv_change": 1.7,
+        "short_vol_ratio": 46.9,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "SGOV": {
         "sector": "SGOV",
         "price_change": -0.29,
-        "oi_change": 3.5,
-        "iv_change": 0.4,
-        "short_vol_ratio": 47.4,
+        "oi_change": 2.3,
+        "iv_change": 2.0,
+        "short_vol_ratio": 53.3,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "GLD": {
         "sector": "GLD",
         "price_change": -1.53,
-        "oi_change": -1.3,
-        "iv_change": 2.2,
-        "short_vol_ratio": 48.0,
+        "oi_change": -1.5,
+        "iv_change": 2.4,
+        "short_vol_ratio": 61.0,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       }
     },
     "ai_summary": "マスター、当週の資金サイクル診断だ。最大上昇はSaaS・ソフト (+5.74%)、最大下落は金 (Gold) (-2.75%)となっているぞ。",
     "sector_ai_summaries": {
-      "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.05% と軟調な中、建玉(OI)が +2.7% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +3.04% と跳ね上がっているが、建玉(OI)が -3.9% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +5.74% と跳ね上がっているが、建玉(OI)が -3.9% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +0.23% に対し、建玉(OI)が +1.9% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +2.29% に対し、建玉(OI)が +3.0% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +2.2% に対し、建玉(OI)が +2.8% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +1.06% に対し、建玉(OI)が +1.8% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +1.28% に対し、建玉(OI)が +2.3% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +4.18% と跳ね上がっているが、建玉(OI)が -2.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n本日は -0.54% と軟調な中、建玉(OI)が +2.0% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n本日は -0.52% と軟調な中、建玉(OI)が +2.9% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -2.75% の下落に伴い建玉(OI)も -1.5% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
+      "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.05% と軟調な中、建玉(OI)が +1.8% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +3.04% と跳ね上がっているが、建玉(OI)が -1.9% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +5.74% と跳ね上がっているが、建玉(OI)が -2.3% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +0.23% に対し、建玉(OI)が +0.6% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +2.29% に対し、建玉(OI)が +3.3% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +2.2% に対し、建玉(OI)が +3.1% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +1.06% に対し、建玉(OI)が +1.7% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +1.28% に対し、建玉(OI)が +3.2% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +4.18% と跳ね上がっているが、建玉(OI)が -0.7% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n本日は -0.54% と軟調な中、建玉(OI)が +1.1% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n本日は -0.52% と軟調な中、建玉(OI)が +2.4% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -2.75% の下落に伴い建玉(OI)も -1.9% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
     },
     "sector_news": {
       "SOXX": [
         {
-          "title": "チップ株の反発により、市場はジェットコースターのような週を終えた",
+          "title": "チップ株の回復により、市場はジェットコースターの週を終えた",
           "original_title": "Markets close out a roller-coaster week as chip stocks rebound",
           "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
           "publisher": "Yahoo Finance Video"
@@ -2179,7 +2179,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "セクター最新情報: ハイテク株は金曜午後に上昇",
+          "title": "セクター最新情報: 金曜午後、ハイテク株が上昇",
           "original_title": "Sector Update: Tech Stocks Rise Friday Afternoon",
           "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html",
           "publisher": "MT Newswires"
@@ -2229,7 +2229,7 @@
           "publisher": "Investing.com"
         },
         {
-          "title": "AI サイバー攻撃の需要を最もよく捕捉できるのは、ソフトウェアエクスポージャを持つどのファンドですか?",
+          "title": "AI サイバー攻撃の需要を最もよく捕らえられるのは、ソフトウェアエクスポージャを持つどのファンドでしょうか?",
           "original_title": "Which Funds With Software Exposure Best Capture AI Cyberattack Demand?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/funds-software-exposure-best-capture-130810497.html",
           "publisher": "Simply Wall St."
@@ -2301,7 +2301,7 @@
       ],
       "XLF": [
         {
-          "title": "セクター最新情報: 午後遅くに金融株が上昇",
+          "title": "セクター最新情報：午後遅くに金融株が上昇",
           "original_title": "Sector Update: Financial Stocks Advance Late Afternoon",
           "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210055626.html",
           "publisher": "MT Newswires"
@@ -2325,7 +2325,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "XLFの6銀行は100万ドル当たり19万1000ドルの費用がかかる可能性がある",
+          "title": "XLFの6銀行は100万ドル当たり19万1000ドルのコストがかかる可能性がある",
           "original_title": "XLF's Six Banks Could Cost $191,000 Per $1 Million",
           "link": "https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18",
           "publisher": "Trefis"
@@ -2415,7 +2415,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "2026 年に最高のパフォーマンスを発揮するセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
+          "title": "2026 年の最もパフォーマンスの高いセクターはこのセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
           "original_title": "It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?",
           "link": "https://www.fool.com/investing/2026/12/18/it-looks-like-this-will-be-the-best-performing-sector-of-2026-can-it-continue-to-outperform/",
           "publisher": "Motley Fool"
@@ -2453,7 +2453,7 @@
           "publisher": "Barrons.com"
         },
         {
-          "title": "Coinbase、11のiShares ETFに関連付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに設定",
+          "title": "Coinbase、11のiShares ETFに紐付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに",
           "original_title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
           "link": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/",
           "publisher": "Unchained"
@@ -2461,7 +2461,7 @@
       ],
       "SGOV": [
         {
-          "title": "離婚調停で61歳の彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
+          "title": "離婚調停で61歳になった彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
           "original_title": "Her Divorce Settlement Left Her $450,000 at 61. Turning It Into a Monthly Check Comes Down to Three Choices",
           "link": "https://247wallst.com/personal-finance/2026/12/18/her-divorce-settlement-left-her-450000-at-61-turning-it-into-a-monthly-check-comes-down-to-three-choices/",
           "publisher": "24/7 Wall St."
@@ -2473,15 +2473,15 @@
           "publisher": "Trefis"
         },
         {
-          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
-          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
-          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
           "title": "62 歳または 70 歳の社会保障: 誰が待つべきですか?",
           "original_title": "Social Security At 62 Or 70: Who Should Wait?",
           "link": "https://www.trefis.com/stock/sgov/articles/635571/social-security-at-62-67-or-70-which-check-should-you-take/2026-12-18",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
+          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
+          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
           "publisher": "Trefis"
         },
         {
@@ -2499,7 +2499,7 @@
           "publisher": "24/7 Wall St."
         },
         {
-          "title": "利上げオッズが85％に達し、金の回復が鈍化",
+          "title": "利上げオッズが85%に達し、金の回復が鈍化",
           "original_title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
           "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html",
           "publisher": "GuruFocus.com"
@@ -2526,7 +2526,7 @@
     }
   },
   "1M": {
-    "last_updated": "2026-12-19 09:29 JST",
+    "last_updated": "2026-12-19 09:54 JST",
     "market_date": "2026-12-18",
     "nodes": [
       {
@@ -2630,30 +2630,6 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "メガテック・IT (XLK)",
-        "value": 0.36,
-        "quality": "SHORT_COVER",
-        "quality_color": "#F59E0B",
-        "quality_label": "ショートカバー（空売りの買い戻し）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
-        "target": "SaaS・ソフト (IGV)",
-        "value": 0.4,
-        "quality": "SHORT_COVER",
-        "quality_color": "#F59E0B",
-        "quality_label": "ショートカバー（空売りの買い戻し）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
-        "target": "ヘルスケア (XLV)",
-        "value": 0.45,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
-        "target": "生活必需品 (XLP)",
         "value": 0.47,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
@@ -2661,110 +2637,70 @@
       },
       {
         "source": "半導体・AI (SOXX)",
-        "target": "金融 (XLF)",
-        "value": 0.57,
-        "quality": "SHORT_COVER",
-        "quality_color": "#F59E0B",
-        "quality_label": "ショートカバー（空売りの買い戻し）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
-        "target": "公益・電力インフラ (XLU)",
-        "value": 0.42,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
-        "target": "中小型株 (IWM)",
-        "value": 0.44,
-        "quality": "REAL_BUY",
-        "quality_color": "#10B981",
-        "quality_label": "本物のロング（買い集め）"
-      },
-      {
-        "source": "半導体・AI (SOXX)",
-        "target": "エネルギー (XLE)",
-        "value": 0.5,
-        "quality": "SHORT_COVER",
-        "quality_color": "#F59E0B",
-        "quality_label": "ショートカバー（空売りの買い戻し）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
-        "target": "メガテック・IT (XLK)",
-        "value": 5.1,
-        "quality": "SHORT_COVER",
-        "quality_color": "#F59E0B",
-        "quality_label": "ショートカバー（空売りの買い戻し）"
-      },
-      {
-        "source": "米国20年超国債 (TLT)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 3.78,
+        "value": 0.41,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
-        "source": "米国20年超国債 (TLT)",
+        "source": "半導体・AI (SOXX)",
         "target": "ヘルスケア (XLV)",
-        "value": 2.52,
+        "value": 0.41,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "米国20年超国債 (TLT)",
+        "source": "半導体・AI (SOXX)",
         "target": "生活必需品 (XLP)",
-        "value": 3.71,
+        "value": 0.37,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
-        "source": "米国20年超国債 (TLT)",
+        "source": "半導体・AI (SOXX)",
         "target": "金融 (XLF)",
-        "value": 4.16,
+        "value": 0.49,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
-        "source": "米国20年超国債 (TLT)",
+        "source": "半導体・AI (SOXX)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 5.71,
+        "value": 0.41,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "米国20年超国債 (TLT)",
+        "source": "半導体・AI (SOXX)",
         "target": "中小型株 (IWM)",
-        "value": 5.13,
+        "value": 0.52,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
       },
       {
-        "source": "米国20年超国債 (TLT)",
+        "source": "半導体・AI (SOXX)",
         "target": "エネルギー (XLE)",
-        "value": 4.95,
+        "value": 0.52,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "メガテック・IT (XLK)",
-        "value": 5.4,
+        "value": 5.39,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
-        "source": "現金・短期債 (SGOV)",
+        "source": "米国20年超国債 (TLT)",
         "target": "SaaS・ソフト (IGV)",
         "value": 4.56,
         "quality": "SHORT_COVER",
@@ -2772,9 +2708,73 @@
         "quality_label": "ショートカバー（空売りの買い戻し）"
       },
       {
+        "source": "米国20年超国債 (TLT)",
+        "target": "ヘルスケア (XLV)",
+        "value": 1.69,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "生活必需品 (XLP)",
+        "value": 5.18,
+        "quality": "SHORT_COVER",
+        "quality_color": "#F59E0B",
+        "quality_label": "ショートカバー（空売りの買い戻し）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "金融 (XLF)",
+        "value": 4.45,
+        "quality": "SHORT_COVER",
+        "quality_color": "#F59E0B",
+        "quality_label": "ショートカバー（空売りの買い戻し）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "公益・電力インフラ (XLU)",
+        "value": 5.04,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "中小型株 (IWM)",
+        "value": 3.95,
+        "quality": "REAL_BUY",
+        "quality_color": "#10B981",
+        "quality_label": "本物のロング（買い集め）"
+      },
+      {
+        "source": "米国20年超国債 (TLT)",
+        "target": "エネルギー (XLE)",
+        "value": 5.1,
+        "quality": "SHORT_COVER",
+        "quality_color": "#F59E0B",
+        "quality_label": "ショートカバー（空売りの買い戻し）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "メガテック・IT (XLK)",
+        "value": 5.69,
+        "quality": "SHORT_COVER",
+        "quality_color": "#F59E0B",
+        "quality_label": "ショートカバー（空売りの買い戻し）"
+      },
+      {
+        "source": "現金・短期債 (SGOV)",
+        "target": "SaaS・ソフト (IGV)",
+        "value": 4.28,
+        "quality": "SHORT_COVER",
+        "quality_color": "#F59E0B",
+        "quality_label": "ショートカバー（空売りの買い戻し）"
+      },
+      {
         "source": "現金・短期債 (SGOV)",
         "target": "ヘルスケア (XLV)",
-        "value": 1.99,
+        "value": 2.41,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -2782,7 +2782,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "生活必需品 (XLP)",
-        "value": 5.13,
+        "value": 4.11,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2790,7 +2790,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "金融 (XLF)",
-        "value": 4.08,
+        "value": 4.41,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2798,7 +2798,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 3.95,
+        "value": 5.69,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -2806,7 +2806,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "中小型株 (IWM)",
-        "value": 4.85,
+        "value": 4.68,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -2814,7 +2814,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "エネルギー (XLE)",
-        "value": 4.67,
+        "value": 5.3,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2822,7 +2822,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "メガテック・IT (XLK)",
-        "value": 22.43,
+        "value": 28.69,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2830,7 +2830,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 29.78,
+        "value": 28.77,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2838,7 +2838,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "ヘルスケア (XLV)",
-        "value": 2.49,
+        "value": 2.63,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -2846,7 +2846,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "生活必需品 (XLP)",
-        "value": 23.92,
+        "value": 16.84,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2854,7 +2854,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "金融 (XLF)",
-        "value": 15.04,
+        "value": 23.63,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2862,7 +2862,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 11.96,
+        "value": 10.76,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -2870,7 +2870,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "中小型株 (IWM)",
-        "value": 9.04,
+        "value": 12.37,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -2878,7 +2878,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "エネルギー (XLE)",
-        "value": 29.64,
+        "value": 25.07,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -2888,9 +2888,9 @@
       "SOXX": {
         "name": "半導体・AI",
         "price_change": -0.1,
-        "oi_change": 3.6,
-        "iv_change": 0.9,
-        "short_vol_ratio": 50.9,
+        "oi_change": 1.9,
+        "iv_change": 1.6,
+        "short_vol_ratio": 59.6,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -2905,9 +2905,9 @@
       "XLK": {
         "name": "メガテック・IT",
         "price_change": 5.92,
-        "oi_change": -0.5,
-        "iv_change": 4.8,
-        "short_vol_ratio": 46.4,
+        "oi_change": -2.7,
+        "iv_change": 2.5,
+        "short_vol_ratio": 36.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -2922,9 +2922,9 @@
       "IGV": {
         "name": "SaaS・ソフト",
         "price_change": 11.16,
-        "oi_change": -0.6,
-        "iv_change": 1.5,
-        "short_vol_ratio": 49.1,
+        "oi_change": -3.9,
+        "iv_change": 3.6,
+        "short_vol_ratio": 41.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -2940,9 +2940,9 @@
       "XLV": {
         "name": "ヘルスケア",
         "price_change": 0.46,
-        "oi_change": 2.6,
-        "iv_change": 0.6,
-        "short_vol_ratio": 35.8,
+        "oi_change": 3.4,
+        "iv_change": -0.1,
+        "short_vol_ratio": 36.3,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -2957,9 +2957,9 @@
       "XLP": {
         "name": "生活必需品",
         "price_change": 4.44,
-        "oi_change": -0.6,
-        "iv_change": 4.5,
-        "short_vol_ratio": 44.5,
+        "oi_change": -0.4,
+        "iv_change": 1.9,
+        "short_vol_ratio": 49.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -2974,9 +2974,9 @@
       "XLF": {
         "name": "金融",
         "price_change": 4.27,
-        "oi_change": -0.8,
+        "oi_change": -2.8,
         "iv_change": 2.4,
-        "short_vol_ratio": 49.6,
+        "short_vol_ratio": 39.0,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -2991,9 +2991,9 @@
       "XLU": {
         "name": "公益・電力インフラ",
         "price_change": 2.06,
-        "oi_change": 2.0,
-        "iv_change": 0.0,
-        "short_vol_ratio": 46.9,
+        "oi_change": 2.2,
+        "iv_change": 0.7,
+        "short_vol_ratio": 47.3,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -3008,9 +3008,9 @@
       "IWM": {
         "name": "中小型株",
         "price_change": 2.48,
-        "oi_change": 2.4,
-        "iv_change": -1.1,
-        "short_vol_ratio": 45.8,
+        "oi_change": 2.9,
+        "iv_change": -0.4,
+        "short_vol_ratio": 42.4,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -3022,9 +3022,9 @@
       "XLE": {
         "name": "エネルギー",
         "price_change": 8.12,
-        "oi_change": -3.0,
-        "iv_change": 2.7,
-        "short_vol_ratio": 38.9,
+        "oi_change": -3.1,
+        "iv_change": 2.9,
+        "short_vol_ratio": 46.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -3038,9 +3038,9 @@
       "TLT": {
         "name": "米国20年超国債",
         "price_change": -1.05,
-        "oi_change": 2.9,
+        "oi_change": 2.7,
         "iv_change": 1.8,
-        "short_vol_ratio": 57.0,
+        "short_vol_ratio": 49.9,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -3052,9 +3052,9 @@
       "SGOV": {
         "name": "現金・短期債",
         "price_change": -1.01,
-        "oi_change": 0.8,
-        "iv_change": 1.6,
-        "short_vol_ratio": 57.2,
+        "oi_change": 3.7,
+        "iv_change": 0.9,
+        "short_vol_ratio": 52.2,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -3066,9 +3066,9 @@
       "GLD": {
         "name": "金 (Gold)",
         "price_change": -5.36,
-        "oi_change": -1.3,
-        "iv_change": 2.9,
-        "short_vol_ratio": 54.0,
+        "oi_change": -1.2,
+        "iv_change": 0.7,
+        "short_vol_ratio": 53.7,
         "quality": "LONG_UNWIND",
         "quality_label": "ロング投げ売り・利確",
         "quality_color": "#F97316",
@@ -3081,280 +3081,280 @@
     "stock_details": {
       "NVDA": {
         "sector": "XLK",
-        "price_change": 2.5,
-        "oi_change": 0.2,
-        "iv_change": 3.8,
-        "short_vol_ratio": 46.0,
+        "price_change": 2.93,
+        "oi_change": -2.9,
+        "iv_change": 2.1,
+        "short_vol_ratio": 38.5,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AVGO": {
         "sector": "XLK",
         "price_change": 0.51,
-        "oi_change": -0.7,
-        "iv_change": 5.7,
-        "short_vol_ratio": 47.2,
+        "oi_change": -2.8,
+        "iv_change": 1.9,
+        "short_vol_ratio": 36.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AMD": {
         "sector": "SOXX",
         "price_change": 1.12,
-        "oi_change": 3.5,
-        "iv_change": 1.6,
-        "short_vol_ratio": 50.5,
-        "quality": "REAL_BUY",
-        "quality_label": "本物ロング"
+        "oi_change": 1.2,
+        "iv_change": 2.1,
+        "short_vol_ratio": 59.9,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
       },
       "TSM": {
         "sector": "SOXX",
         "price_change": -0.56,
-        "oi_change": 3.5,
+        "oi_change": 1.6,
         "iv_change": 1.4,
-        "short_vol_ratio": 51.2,
+        "short_vol_ratio": 58.3,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "AAPL": {
         "sector": "XLK",
         "price_change": 2.75,
-        "oi_change": -0.8,
-        "iv_change": 4.5,
-        "short_vol_ratio": 44.6,
+        "oi_change": -3.1,
+        "iv_change": 2.8,
+        "short_vol_ratio": 36.8,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "MSFT": {
         "sector": "XLK",
         "price_change": 2.95,
-        "oi_change": 0.3,
-        "iv_change": 5.7,
-        "short_vol_ratio": 47.3,
+        "oi_change": -1.9,
+        "iv_change": 3.1,
+        "short_vol_ratio": 37.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CRM": {
         "sector": "IGV",
         "price_change": -0.99,
-        "oi_change": -0.6,
-        "iv_change": 1.6,
-        "short_vol_ratio": 51.0,
+        "oi_change": -4.4,
+        "iv_change": 4.4,
+        "short_vol_ratio": 43.1,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "WDAY": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -0.3,
-        "iv_change": 2.3,
-        "short_vol_ratio": 49.1,
+        "oi_change": -3.4,
+        "iv_change": 4.5,
+        "short_vol_ratio": 40.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "DDOG": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -0.3,
-        "iv_change": 2.0,
-        "short_vol_ratio": 50.2,
+        "oi_change": -3.8,
+        "iv_change": 4.6,
+        "short_vol_ratio": 40.2,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "NET": {
         "sector": "IGV",
         "price_change": 2.4,
-        "oi_change": -0.4,
-        "iv_change": 1.3,
-        "short_vol_ratio": 50.6,
+        "oi_change": -3.6,
+        "iv_change": 4.1,
+        "short_vol_ratio": 41.0,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "TEAM": {
         "sector": "IGV",
         "price_change": -0.97,
-        "oi_change": -0.7,
-        "iv_change": 2.1,
-        "short_vol_ratio": 48.0,
+        "oi_change": -3.9,
+        "iv_change": 3.3,
+        "short_vol_ratio": 40.6,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "LLY": {
         "sector": "XLV",
         "price_change": -0.75,
-        "oi_change": 2.7,
-        "iv_change": -0.1,
-        "short_vol_ratio": 34.1,
+        "oi_change": 4.3,
+        "iv_change": -0.0,
+        "short_vol_ratio": 37.9,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "UNH": {
         "sector": "XLV",
         "price_change": -0.54,
-        "oi_change": 1.9,
+        "oi_change": 3.1,
         "iv_change": 0.1,
-        "short_vol_ratio": 36.7,
+        "short_vol_ratio": 35.1,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "JNJ": {
         "sector": "XLV",
         "price_change": 0.47,
-        "oi_change": 3.2,
-        "iv_change": 0.8,
-        "short_vol_ratio": 36.0,
+        "oi_change": 3.9,
+        "iv_change": -0.3,
+        "short_vol_ratio": 36.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "PFE": {
         "sector": "XLV",
         "price_change": -0.85,
-        "oi_change": 2.8,
-        "iv_change": 1.2,
-        "short_vol_ratio": 34.1,
+        "oi_change": 3.1,
+        "iv_change": 0.7,
+        "short_vol_ratio": 34.7,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "PG": {
         "sector": "XLP",
         "price_change": 1.38,
-        "oi_change": -0.1,
-        "iv_change": 4.1,
-        "short_vol_ratio": 43.5,
+        "oi_change": -0.0,
+        "iv_change": 1.1,
+        "short_vol_ratio": 50.2,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "COST": {
         "sector": "XLP",
         "price_change": 2.09,
-        "oi_change": -0.4,
-        "iv_change": 5.0,
-        "short_vol_ratio": 45.8,
+        "oi_change": -0.5,
+        "iv_change": 1.4,
+        "short_vol_ratio": 49.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "KO": {
         "sector": "XLP",
         "price_change": 0.64,
-        "oi_change": -0.6,
-        "iv_change": 5.4,
-        "short_vol_ratio": 44.5,
+        "oi_change": -0.7,
+        "iv_change": 2.4,
+        "short_vol_ratio": 50.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "PEP": {
         "sector": "XLP",
         "price_change": 2.13,
-        "oi_change": 0.2,
-        "iv_change": 5.3,
-        "short_vol_ratio": 45.1,
+        "oi_change": -1.0,
+        "iv_change": 1.6,
+        "short_vol_ratio": 49.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "JPM": {
         "sector": "XLF",
         "price_change": 1.11,
-        "oi_change": -1.2,
-        "iv_change": 2.6,
-        "short_vol_ratio": 51.0,
+        "oi_change": -3.4,
+        "iv_change": 3.3,
+        "short_vol_ratio": 39.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "BAC": {
         "sector": "XLF",
         "price_change": 0.98,
-        "oi_change": -0.9,
-        "iv_change": 2.2,
-        "short_vol_ratio": 49.7,
+        "oi_change": -2.2,
+        "iv_change": 3.1,
+        "short_vol_ratio": 38.8,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "BRK.B": {
         "sector": "XLF",
         "price_change": 1.69,
-        "oi_change": -1.6,
-        "iv_change": 2.7,
-        "short_vol_ratio": 48.2,
+        "oi_change": -3.2,
+        "iv_change": 3.3,
+        "short_vol_ratio": 39.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "C": {
         "sector": "XLF",
         "price_change": 2.0,
-        "oi_change": -0.5,
-        "iv_change": 1.8,
-        "short_vol_ratio": 49.1,
+        "oi_change": -3.0,
+        "iv_change": 2.8,
+        "short_vol_ratio": 38.5,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "NEE": {
         "sector": "XLU",
         "price_change": 1.12,
-        "oi_change": 1.6,
-        "iv_change": 0.9,
-        "short_vol_ratio": 45.0,
+        "oi_change": 2.7,
+        "iv_change": 1.3,
+        "short_vol_ratio": 49.1,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "CEG": {
         "sector": "XLU",
         "price_change": 2.1,
-        "oi_change": 1.3,
-        "iv_change": 1.0,
-        "short_vol_ratio": 47.7,
+        "oi_change": 2.8,
+        "iv_change": 0.2,
+        "short_vol_ratio": 47.3,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "DUK": {
         "sector": "XLU",
         "price_change": 0.16,
-        "oi_change": 2.0,
-        "iv_change": 0.3,
-        "short_vol_ratio": 45.8,
+        "oi_change": 1.3,
+        "iv_change": 0.6,
+        "short_vol_ratio": 45.9,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "AEP": {
         "sector": "XLU",
         "price_change": 0.37,
-        "oi_change": 2.1,
-        "iv_change": 0.3,
-        "short_vol_ratio": 45.9,
+        "oi_change": 2.2,
+        "iv_change": 1.4,
+        "short_vol_ratio": 45.8,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "IWM": {
         "sector": "IWM",
         "price_change": 0.71,
-        "oi_change": 2.2,
-        "iv_change": -0.2,
-        "short_vol_ratio": 44.6,
+        "oi_change": 3.3,
+        "iv_change": -1.1,
+        "short_vol_ratio": 42.2,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "XOM": {
         "sector": "XLE",
         "price_change": 2.78,
-        "oi_change": -2.4,
+        "oi_change": -3.4,
         "iv_change": 3.0,
-        "short_vol_ratio": 38.9,
+        "short_vol_ratio": 46.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CVX": {
         "sector": "XLE",
         "price_change": 1.95,
-        "oi_change": -3.3,
-        "iv_change": 2.4,
-        "short_vol_ratio": 37.9,
+        "oi_change": -3.5,
+        "iv_change": 2.1,
+        "short_vol_ratio": 46.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "COP": {
         "sector": "XLE",
         "price_change": 2.16,
-        "oi_change": -3.8,
-        "iv_change": 2.6,
-        "short_vol_ratio": 37.7,
+        "oi_change": -2.3,
+        "iv_change": 3.3,
+        "short_vol_ratio": 46.0,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
@@ -3362,17 +3362,17 @@
         "sector": "TLT",
         "price_change": -0.3,
         "oi_change": 2.8,
-        "iv_change": 2.8,
-        "short_vol_ratio": 56.2,
+        "iv_change": 2.1,
+        "short_vol_ratio": 50.0,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "SGOV": {
         "sector": "SGOV",
         "price_change": -0.29,
-        "oi_change": 0.7,
-        "iv_change": 1.4,
-        "short_vol_ratio": 55.8,
+        "oi_change": 3.6,
+        "iv_change": 0.5,
+        "short_vol_ratio": 54.0,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
@@ -3380,31 +3380,31 @@
         "sector": "GLD",
         "price_change": -1.53,
         "oi_change": -2.2,
-        "iv_change": 1.9,
-        "short_vol_ratio": 52.0,
+        "iv_change": 0.7,
+        "short_vol_ratio": 55.4,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       }
     },
     "ai_summary": "マスター、当月の確証データだ。SaaS・ソフト への資金流入の質がファクトデータで裏付けられている。",
     "sector_ai_summaries": {
-      "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.1% と軟調な中、建玉(OI)が +3.6% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +5.92% と跳ね上がっているが、建玉(OI)が -0.5% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +11.16% と跳ね上がっているが、建玉(OI)が -0.6% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +0.46% に対し、建玉(OI)が +2.6% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +4.44% と跳ね上がっているが、建玉(OI)が -0.6% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +4.27% と跳ね上がっているが、建玉(OI)が -0.8% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +2.06% に対し、建玉(OI)が +2.0% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +2.48% に対し、建玉(OI)が +2.4% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +8.12% と跳ね上がっているが、建玉(OI)が -3.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n本日は -1.05% と軟調な中、建玉(OI)が +2.9% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n本日は -1.01% と軟調な中、建玉(OI)が +0.8% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -5.36% の下落に伴い建玉(OI)も -1.3% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
+      "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.1% と軟調な中、建玉(OI)が +1.9% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +5.92% と跳ね上がっているが、建玉(OI)が -2.7% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +11.16% と跳ね上がっているが、建玉(OI)が -3.9% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +0.46% に対し、建玉(OI)が +3.4% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +4.44% と跳ね上がっているが、建玉(OI)が -0.4% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +4.27% と跳ね上がっているが、建玉(OI)が -2.8% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +2.06% に対し、建玉(OI)が +2.2% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +2.48% に対し、建玉(OI)が +2.9% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +8.12% と跳ね上がっているが、建玉(OI)が -3.1% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n本日は -1.05% と軟調な中、建玉(OI)が +2.7% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n本日は -1.01% と軟調な中、建玉(OI)が +3.7% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -5.36% の下落に伴い建玉(OI)も -1.2% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
     },
     "sector_news": {
       "SOXX": [
         {
-          "title": "チップ株の反発により、市場はジェットコースターのような週を終えた",
+          "title": "チップ株の回復により、市場はジェットコースターの週を終えた",
           "original_title": "Markets close out a roller-coaster week as chip stocks rebound",
           "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
           "publisher": "Yahoo Finance Video"
@@ -3442,7 +3442,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "セクター最新情報: ハイテク株は金曜午後に上昇",
+          "title": "セクター最新情報: 金曜午後、ハイテク株が上昇",
           "original_title": "Sector Update: Tech Stocks Rise Friday Afternoon",
           "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html",
           "publisher": "MT Newswires"
@@ -3492,7 +3492,7 @@
           "publisher": "Investing.com"
         },
         {
-          "title": "AI サイバー攻撃の需要を最もよく捕捉できるのは、ソフトウェアエクスポージャを持つどのファンドですか?",
+          "title": "AI サイバー攻撃の需要を最もよく捕らえられるのは、ソフトウェアエクスポージャを持つどのファンドでしょうか?",
           "original_title": "Which Funds With Software Exposure Best Capture AI Cyberattack Demand?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/funds-software-exposure-best-capture-130810497.html",
           "publisher": "Simply Wall St."
@@ -3564,7 +3564,7 @@
       ],
       "XLF": [
         {
-          "title": "セクター最新情報: 午後遅くに金融株が上昇",
+          "title": "セクター最新情報：午後遅くに金融株が上昇",
           "original_title": "Sector Update: Financial Stocks Advance Late Afternoon",
           "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210055626.html",
           "publisher": "MT Newswires"
@@ -3588,7 +3588,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "XLFの6銀行は100万ドル当たり19万1000ドルの費用がかかる可能性がある",
+          "title": "XLFの6銀行は100万ドル当たり19万1000ドルのコストがかかる可能性がある",
           "original_title": "XLF's Six Banks Could Cost $191,000 Per $1 Million",
           "link": "https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18",
           "publisher": "Trefis"
@@ -3678,7 +3678,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "2026 年に最高のパフォーマンスを発揮するセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
+          "title": "2026 年の最もパフォーマンスの高いセクターはこのセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
           "original_title": "It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?",
           "link": "https://www.fool.com/investing/2026/12/18/it-looks-like-this-will-be-the-best-performing-sector-of-2026-can-it-continue-to-outperform/",
           "publisher": "Motley Fool"
@@ -3716,7 +3716,7 @@
           "publisher": "Barrons.com"
         },
         {
-          "title": "Coinbase、11のiShares ETFに関連付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに設定",
+          "title": "Coinbase、11のiShares ETFに紐付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに",
           "original_title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
           "link": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/",
           "publisher": "Unchained"
@@ -3724,7 +3724,7 @@
       ],
       "SGOV": [
         {
-          "title": "離婚調停で61歳の彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
+          "title": "離婚調停で61歳になった彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
           "original_title": "Her Divorce Settlement Left Her $450,000 at 61. Turning It Into a Monthly Check Comes Down to Three Choices",
           "link": "https://247wallst.com/personal-finance/2026/12/18/her-divorce-settlement-left-her-450000-at-61-turning-it-into-a-monthly-check-comes-down-to-three-choices/",
           "publisher": "24/7 Wall St."
@@ -3736,15 +3736,15 @@
           "publisher": "Trefis"
         },
         {
-          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
-          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
-          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
           "title": "62 歳または 70 歳の社会保障: 誰が待つべきですか?",
           "original_title": "Social Security At 62 Or 70: Who Should Wait?",
           "link": "https://www.trefis.com/stock/sgov/articles/635571/social-security-at-62-67-or-70-which-check-should-you-take/2026-12-18",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
+          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
+          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
           "publisher": "Trefis"
         },
         {
@@ -3762,7 +3762,7 @@
           "publisher": "24/7 Wall St."
         },
         {
-          "title": "利上げオッズが85％に達し、金の回復が鈍化",
+          "title": "利上げオッズが85%に達し、金の回復が鈍化",
           "original_title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
           "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html",
           "publisher": "GuruFocus.com"
@@ -3789,7 +3789,7 @@
     }
   },
   "YTD": {
-    "last_updated": "2026-12-19 09:29 JST",
+    "last_updated": "2026-12-19 09:54 JST",
     "market_date": "2026-12-18",
     "nodes": [
       {
@@ -3893,7 +3893,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "メガテック・IT (XLK)",
-        "value": 2.71,
+        "value": 2.66,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3901,7 +3901,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 3.88,
+        "value": 3.26,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3909,7 +3909,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "ヘルスケア (XLV)",
-        "value": 3.76,
+        "value": 3.73,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -3917,7 +3917,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "生活必需品 (XLP)",
-        "value": 3.8,
+        "value": 3.52,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3925,7 +3925,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "金融 (XLF)",
-        "value": 3.6,
+        "value": 2.97,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3933,7 +3933,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 2.88,
+        "value": 3.79,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3941,7 +3941,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "中小型株 (IWM)",
-        "value": 3.17,
+        "value": 3.06,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3949,7 +3949,7 @@
       {
         "source": "半導体・AI (SOXX)",
         "target": "エネルギー (XLE)",
-        "value": 3.27,
+        "value": 3.16,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3957,7 +3957,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "メガテック・IT (XLK)",
-        "value": 27.62,
+        "value": 38.72,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3965,7 +3965,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 25.27,
+        "value": 26.5,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3973,7 +3973,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "ヘルスケア (XLV)",
-        "value": 14.49,
+        "value": 11.5,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -3981,7 +3981,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "生活必需品 (XLP)",
-        "value": 36.52,
+        "value": 37.36,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3989,7 +3989,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "金融 (XLF)",
-        "value": 26.14,
+        "value": 37.28,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -3997,7 +3997,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 29.82,
+        "value": 32.54,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4005,7 +4005,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "中小型株 (IWM)",
-        "value": 29.61,
+        "value": 32.54,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4013,7 +4013,7 @@
       {
         "source": "米国20年超国債 (TLT)",
         "target": "エネルギー (XLE)",
-        "value": 28.05,
+        "value": 24.67,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4021,7 +4021,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "メガテック・IT (XLK)",
-        "value": 34.56,
+        "value": 36.05,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4029,7 +4029,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 34.61,
+        "value": 35.15,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4037,7 +4037,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "ヘルスケア (XLV)",
-        "value": 10.66,
+        "value": 15.21,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -4045,7 +4045,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "生活必需品 (XLP)",
-        "value": 33.5,
+        "value": 29.86,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4053,7 +4053,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "金融 (XLF)",
-        "value": 23.84,
+        "value": 26.99,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4061,7 +4061,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 32.38,
+        "value": 34.71,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4069,7 +4069,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "中小型株 (IWM)",
-        "value": 27.81,
+        "value": 23.44,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4077,7 +4077,7 @@
       {
         "source": "現金・短期債 (SGOV)",
         "target": "エネルギー (XLE)",
-        "value": 34.35,
+        "value": 26.55,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4085,7 +4085,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "メガテック・IT (XLK)",
-        "value": 172.39,
+        "value": 173.46,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4093,7 +4093,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "SaaS・ソフト (IGV)",
-        "value": 181.8,
+        "value": 149.07,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4101,7 +4101,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "ヘルスケア (XLV)",
-        "value": 10.53,
+        "value": 13.85,
         "quality": "REAL_BUY",
         "quality_color": "#10B981",
         "quality_label": "本物のロング（買い集め）"
@@ -4109,7 +4109,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "生活必需品 (XLP)",
-        "value": 156.23,
+        "value": 144.11,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4117,7 +4117,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "金融 (XLF)",
-        "value": 133.13,
+        "value": 144.39,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4125,7 +4125,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "公益・電力インフラ (XLU)",
-        "value": 49.62,
+        "value": 65.48,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4133,7 +4133,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "中小型株 (IWM)",
-        "value": 90.54,
+        "value": 73.13,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4141,7 +4141,7 @@
       {
         "source": "金 (Gold) (GLD)",
         "target": "エネルギー (XLE)",
-        "value": 135.64,
+        "value": 145.36,
         "quality": "SHORT_COVER",
         "quality_color": "#F59E0B",
         "quality_label": "ショートカバー（空売りの買い戻し）"
@@ -4151,9 +4151,9 @@
       "SOXX": {
         "name": "半導体・AI",
         "price_change": -0.24,
-        "oi_change": 2.0,
-        "iv_change": 1.2,
-        "short_vol_ratio": 61.7,
+        "oi_change": 1.7,
+        "iv_change": 2.7,
+        "short_vol_ratio": 45.2,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート殺到",
         "quality_color": "#EF4444",
@@ -4168,9 +4168,9 @@
       "XLK": {
         "name": "メガテック・IT",
         "price_change": 13.52,
-        "oi_change": -3.4,
-        "iv_change": 1.6,
-        "short_vol_ratio": 44.5,
+        "oi_change": -3.0,
+        "iv_change": 3.4,
+        "short_vol_ratio": 45.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4185,9 +4185,9 @@
       "IGV": {
         "name": "SaaS・ソフト",
         "price_change": 25.52,
-        "oi_change": -2.7,
-        "iv_change": 2.6,
-        "short_vol_ratio": 41.1,
+        "oi_change": -3.0,
+        "iv_change": 3.8,
+        "short_vol_ratio": 46.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4203,9 +4203,9 @@
       "XLV": {
         "name": "ヘルスケア",
         "price_change": 1.04,
-        "oi_change": 1.5,
-        "iv_change": 0.1,
-        "short_vol_ratio": 45.3,
+        "oi_change": 2.8,
+        "iv_change": 1.3,
+        "short_vol_ratio": 42.9,
         "quality": "REAL_BUY",
         "quality_label": "本物のロング（買い集め）",
         "quality_color": "#10B981",
@@ -4220,9 +4220,9 @@
       "XLP": {
         "name": "生活必需品",
         "price_change": 10.16,
-        "oi_change": -3.0,
-        "iv_change": 3.6,
-        "short_vol_ratio": 43.9,
+        "oi_change": -3.3,
+        "iv_change": 4.5,
+        "short_vol_ratio": 47.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4237,9 +4237,9 @@
       "XLF": {
         "name": "金融",
         "price_change": 9.76,
-        "oi_change": -0.9,
-        "iv_change": 4.6,
-        "short_vol_ratio": 47.9,
+        "oi_change": -2.9,
+        "iv_change": 1.6,
+        "short_vol_ratio": 38.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4254,9 +4254,9 @@
       "XLU": {
         "name": "公益・電力インフラ",
         "price_change": 4.72,
-        "oi_change": -2.0,
-        "iv_change": 2.0,
-        "short_vol_ratio": 43.5,
+        "oi_change": -1.4,
+        "iv_change": 4.2,
+        "short_vol_ratio": 47.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4271,9 +4271,9 @@
       "IWM": {
         "name": "中小型株",
         "price_change": 5.68,
-        "oi_change": -4.1,
-        "iv_change": 2.3,
-        "short_vol_ratio": 45.0,
+        "oi_change": -2.0,
+        "iv_change": 4.3,
+        "short_vol_ratio": 37.2,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4285,9 +4285,9 @@
       "XLE": {
         "name": "エネルギー",
         "price_change": 18.56,
-        "oi_change": -0.6,
-        "iv_change": 3.0,
-        "short_vol_ratio": 36.4,
+        "oi_change": -0.7,
+        "iv_change": 3.8,
+        "short_vol_ratio": 48.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー（空売りの買い戻し）",
         "quality_color": "#F59E0B",
@@ -4301,9 +4301,9 @@
       "TLT": {
         "name": "米国20年超国債",
         "price_change": -2.4,
-        "oi_change": -2.2,
-        "iv_change": 3.2,
-        "short_vol_ratio": 54.4,
+        "oi_change": -2.8,
+        "iv_change": 0.0,
+        "short_vol_ratio": 58.8,
         "quality": "LONG_UNWIND",
         "quality_label": "ロング投げ売り・利確",
         "quality_color": "#F97316",
@@ -4315,9 +4315,9 @@
       "SGOV": {
         "name": "現金・短期債",
         "price_change": -2.32,
-        "oi_change": -1.7,
-        "iv_change": 3.2,
-        "short_vol_ratio": 45.1,
+        "oi_change": -2.5,
+        "iv_change": 1.2,
+        "short_vol_ratio": 47.5,
         "quality": "LONG_UNWIND",
         "quality_label": "ロング投げ売り・利確",
         "quality_color": "#F97316",
@@ -4329,9 +4329,9 @@
       "GLD": {
         "name": "金 (Gold)",
         "price_change": -12.24,
-        "oi_change": -2.1,
-        "iv_change": 2.9,
-        "short_vol_ratio": 57.3,
+        "oi_change": -3.3,
+        "iv_change": 1.9,
+        "short_vol_ratio": 59.5,
         "quality": "LONG_UNWIND",
         "quality_label": "ロング投げ売り・利確",
         "quality_color": "#F97316",
@@ -4344,145 +4344,145 @@
     "stock_details": {
       "NVDA": {
         "sector": "XLK",
-        "price_change": 2.5,
-        "oi_change": -3.8,
-        "iv_change": 2.3,
-        "short_vol_ratio": 44.4,
+        "price_change": 2.93,
+        "oi_change": -2.3,
+        "iv_change": 3.6,
+        "short_vol_ratio": 46.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AVGO": {
         "sector": "XLK",
         "price_change": 0.51,
-        "oi_change": -2.9,
-        "iv_change": 0.8,
-        "short_vol_ratio": 46.2,
+        "oi_change": -3.7,
+        "iv_change": 3.6,
+        "short_vol_ratio": 44.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AMD": {
         "sector": "SOXX",
         "price_change": 1.12,
-        "oi_change": 1.1,
-        "iv_change": 1.6,
-        "short_vol_ratio": 60.1,
-        "quality": "REAL_BUY",
-        "quality_label": "本物ロング"
+        "oi_change": 2.0,
+        "iv_change": 3.6,
+        "short_vol_ratio": 43.8,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
       },
       "TSM": {
         "sector": "SOXX",
         "price_change": -0.56,
-        "oi_change": 1.1,
-        "iv_change": 1.6,
-        "short_vol_ratio": 63.5,
+        "oi_change": 0.8,
+        "iv_change": 2.9,
+        "short_vol_ratio": 46.0,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "AAPL": {
         "sector": "XLK",
         "price_change": 2.75,
-        "oi_change": -4.0,
-        "iv_change": 2.1,
-        "short_vol_ratio": 43.5,
+        "oi_change": -3.7,
+        "iv_change": 3.7,
+        "short_vol_ratio": 46.2,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "MSFT": {
         "sector": "XLK",
         "price_change": 2.95,
-        "oi_change": -3.6,
-        "iv_change": 1.1,
-        "short_vol_ratio": 42.5,
+        "oi_change": -2.7,
+        "iv_change": 2.8,
+        "short_vol_ratio": 45.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CRM": {
         "sector": "IGV",
         "price_change": -0.99,
-        "oi_change": -3.2,
-        "iv_change": 3.3,
-        "short_vol_ratio": 42.6,
+        "oi_change": -2.3,
+        "iv_change": 3.2,
+        "short_vol_ratio": 46.5,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "WDAY": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -2.9,
-        "iv_change": 2.9,
-        "short_vol_ratio": 40.0,
+        "oi_change": -2.5,
+        "iv_change": 3.6,
+        "short_vol_ratio": 45.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "DDOG": {
         "sector": "IGV",
         "price_change": 0.94,
-        "oi_change": -3.2,
-        "iv_change": 3.5,
-        "short_vol_ratio": 42.4,
+        "oi_change": -2.3,
+        "iv_change": 3.8,
+        "short_vol_ratio": 45.3,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "NET": {
         "sector": "IGV",
         "price_change": 2.4,
-        "oi_change": -1.9,
-        "iv_change": 1.7,
-        "short_vol_ratio": 42.4,
+        "oi_change": -3.4,
+        "iv_change": 3.6,
+        "short_vol_ratio": 47.5,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "TEAM": {
         "sector": "IGV",
         "price_change": -0.97,
-        "oi_change": -3.2,
-        "iv_change": 1.6,
-        "short_vol_ratio": 41.1,
+        "oi_change": -2.4,
+        "iv_change": 3.8,
+        "short_vol_ratio": 45.6,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "LLY": {
         "sector": "XLV",
         "price_change": -0.75,
-        "oi_change": 1.7,
-        "iv_change": -0.8,
-        "short_vol_ratio": 43.9,
+        "oi_change": 2.8,
+        "iv_change": 0.6,
+        "short_vol_ratio": 42.1,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "UNH": {
         "sector": "XLV",
         "price_change": -0.54,
-        "oi_change": 0.9,
-        "iv_change": -0.3,
-        "short_vol_ratio": 47.2,
+        "oi_change": 3.7,
+        "iv_change": 0.5,
+        "short_vol_ratio": 42.6,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "JNJ": {
         "sector": "XLV",
         "price_change": 0.47,
-        "oi_change": 1.2,
-        "iv_change": 0.4,
-        "short_vol_ratio": 44.7,
+        "oi_change": 1.9,
+        "iv_change": 0.5,
+        "short_vol_ratio": 41.0,
         "quality": "REAL_BUY",
         "quality_label": "本物ロング"
       },
       "PFE": {
         "sector": "XLV",
         "price_change": -0.85,
-        "oi_change": 2.2,
-        "iv_change": -0.8,
-        "short_vol_ratio": 45.6,
+        "oi_change": 2.0,
+        "iv_change": 1.8,
+        "short_vol_ratio": 44.1,
         "quality": "NEW_SHORT",
         "quality_label": "新規ショート"
       },
       "PG": {
         "sector": "XLP",
         "price_change": 1.38,
-        "oi_change": -3.8,
-        "iv_change": 2.7,
-        "short_vol_ratio": 42.0,
+        "oi_change": -3.7,
+        "iv_change": 4.7,
+        "short_vol_ratio": 47.2,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
@@ -4490,17 +4490,17 @@
         "sector": "XLP",
         "price_change": 2.09,
         "oi_change": -3.1,
-        "iv_change": 3.8,
-        "short_vol_ratio": 43.8,
+        "iv_change": 4.0,
+        "short_vol_ratio": 49.5,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "KO": {
         "sector": "XLP",
         "price_change": 0.64,
-        "oi_change": -2.9,
-        "iv_change": 3.6,
-        "short_vol_ratio": 44.7,
+        "oi_change": -3.9,
+        "iv_change": 4.7,
+        "short_vol_ratio": 48.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
@@ -4508,107 +4508,107 @@
         "sector": "XLP",
         "price_change": 2.13,
         "oi_change": -3.4,
-        "iv_change": 2.7,
-        "short_vol_ratio": 43.0,
+        "iv_change": 5.4,
+        "short_vol_ratio": 48.1,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "JPM": {
         "sector": "XLF",
         "price_change": 1.11,
-        "oi_change": -0.7,
-        "iv_change": 4.7,
-        "short_vol_ratio": 46.4,
+        "oi_change": -1.9,
+        "iv_change": 1.6,
+        "short_vol_ratio": 36.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "BAC": {
         "sector": "XLF",
         "price_change": 0.98,
-        "oi_change": -1.6,
-        "iv_change": 5.2,
-        "short_vol_ratio": 47.0,
+        "oi_change": -2.0,
+        "iv_change": 2.1,
+        "short_vol_ratio": 40.7,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "BRK.B": {
         "sector": "XLF",
         "price_change": 1.69,
-        "oi_change": -0.6,
-        "iv_change": 4.6,
-        "short_vol_ratio": 48.3,
+        "oi_change": -2.4,
+        "iv_change": 1.6,
+        "short_vol_ratio": 37.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "C": {
         "sector": "XLF",
         "price_change": 2.0,
-        "oi_change": -0.0,
-        "iv_change": 4.8,
-        "short_vol_ratio": 46.0,
+        "oi_change": -2.8,
+        "iv_change": 2.0,
+        "short_vol_ratio": 38.0,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "NEE": {
         "sector": "XLU",
         "price_change": 1.12,
-        "oi_change": -2.3,
-        "iv_change": 2.9,
-        "short_vol_ratio": 44.8,
+        "oi_change": -1.9,
+        "iv_change": 3.8,
+        "short_vol_ratio": 49.1,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CEG": {
         "sector": "XLU",
         "price_change": 2.1,
-        "oi_change": -1.6,
-        "iv_change": 2.5,
-        "short_vol_ratio": 42.7,
+        "oi_change": -2.1,
+        "iv_change": 4.2,
+        "short_vol_ratio": 45.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "DUK": {
         "sector": "XLU",
         "price_change": 0.16,
-        "oi_change": -2.0,
-        "iv_change": 2.5,
-        "short_vol_ratio": 44.5,
+        "oi_change": -0.6,
+        "iv_change": 4.2,
+        "short_vol_ratio": 48.9,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "AEP": {
         "sector": "XLU",
         "price_change": 0.37,
-        "oi_change": -2.5,
-        "iv_change": 2.7,
-        "short_vol_ratio": 43.9,
+        "oi_change": -1.6,
+        "iv_change": 3.6,
+        "short_vol_ratio": 46.1,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "IWM": {
         "sector": "IWM",
         "price_change": 0.71,
-        "oi_change": -4.2,
-        "iv_change": 3.1,
-        "short_vol_ratio": 45.8,
+        "oi_change": -2.6,
+        "iv_change": 5.2,
+        "short_vol_ratio": 36.6,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "XOM": {
         "sector": "XLE",
         "price_change": 2.78,
-        "oi_change": -1.3,
-        "iv_change": 3.4,
-        "short_vol_ratio": 36.5,
+        "oi_change": 0.3,
+        "iv_change": 4.3,
+        "short_vol_ratio": 49.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "CVX": {
         "sector": "XLE",
         "price_change": 1.95,
-        "oi_change": -0.4,
-        "iv_change": 4.0,
-        "short_vol_ratio": 37.4,
+        "oi_change": -0.8,
+        "iv_change": 3.4,
+        "short_vol_ratio": 48.8,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
@@ -4616,58 +4616,58 @@
         "sector": "XLE",
         "price_change": 2.16,
         "oi_change": 0.1,
-        "iv_change": 3.9,
-        "short_vol_ratio": 36.4,
+        "iv_change": 3.4,
+        "short_vol_ratio": 49.4,
         "quality": "SHORT_COVER",
         "quality_label": "ショートカバー"
       },
       "TLT": {
         "sector": "TLT",
         "price_change": -0.3,
-        "oi_change": -2.2,
-        "iv_change": 3.8,
-        "short_vol_ratio": 53.2,
+        "oi_change": -2.0,
+        "iv_change": -0.1,
+        "short_vol_ratio": 60.1,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "SGOV": {
         "sector": "SGOV",
         "price_change": -0.29,
-        "oi_change": -2.7,
-        "iv_change": 3.4,
-        "short_vol_ratio": 43.7,
+        "oi_change": -1.6,
+        "iv_change": 1.5,
+        "short_vol_ratio": 49.3,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       },
       "GLD": {
         "sector": "GLD",
         "price_change": -1.53,
-        "oi_change": -2.2,
-        "iv_change": 3.3,
-        "short_vol_ratio": 56.9,
+        "oi_change": -3.3,
+        "iv_change": 1.8,
+        "short_vol_ratio": 61.3,
         "quality": "LONG_UNWIND",
         "quality_label": "利確・投げ"
       }
     },
     "ai_summary": "マスター、年初来のマクロ循環データだ。大局的なセクター配置転換を注視すべきだ。",
     "sector_ai_summaries": {
-      "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.24% と軟調な中、建玉(OI)が +2.0% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
-      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +13.52% と跳ね上がっているが、建玉(OI)が -3.4% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +25.52% と跳ね上がっているが、建玉(OI)が -2.7% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +1.04% に対し、建玉(OI)が +1.5% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
-      "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +10.16% と跳ね上がっているが、建玉(OI)が -3.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +9.76% と跳ね上がっているが、建玉(OI)が -0.9% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +4.72% と跳ね上がっているが、建玉(OI)が -2.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +5.68% と跳ね上がっているが、建玉(OI)が -4.1% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +18.56% と跳ね上がっているが、建玉(OI)が -0.6% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
-      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n株価 -2.4% の下落に伴い建玉(OI)も -2.2% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。",
-      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n株価 -2.32% の下落に伴い建玉(OI)も -1.7% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。",
-      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -12.24% の下落に伴い建玉(OI)も -2.1% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
+      "SOXX": "マスター、【半導体・AI (SOXX)】のピンポイント診断だ！\n本日は -0.24% と軟調な中、建玉(OI)が +1.7% 増加している。空売り筋による【新規ショート打診】が殺到している状態だ。底打ちシグナルが出るまで静観が賢明だ。",
+      "XLK": "マスター、【メガテック・IT (XLK)】のピンポイント診断だ！\n本日は騰落率 +13.52% と跳ね上がっているが、建玉(OI)が -3.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "IGV": "マスター、【SaaS・ソフト (IGV)】のピンポイント診断だ！\n本日は騰落率 +25.52% と跳ね上がっているが、建玉(OI)が -3.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLV": "マスター、【ヘルスケア (XLV)】のピンポイント診断だ！\n本日は騰落率 +1.04% に対し、建玉(OI)が +2.8% と増加。IVも落ち着いており、機関投資家による【本物の新規ロング買集め】が確認できるぞ。持続力のある強い上昇だ！",
+      "XLP": "マスター、【生活必需品 (XLP)】のピンポイント診断だ！\n本日は騰落率 +10.16% と跳ね上がっているが、建玉(OI)が -3.3% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLF": "マスター、【金融 (XLF)】のピンポイント診断だ！\n本日は騰落率 +9.76% と跳ね上がっているが、建玉(OI)が -2.9% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLU": "マスター、【公益・電力インフラ (XLU)】のピンポイント診断だ！\n本日は騰落率 +4.72% と跳ね上がっているが、建玉(OI)が -1.4% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "IWM": "マスター、【中小型株 (IWM)】のピンポイント診断だ！\n本日は騰落率 +5.68% と跳ね上がっているが、建玉(OI)が -2.0% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "XLE": "マスター、【エネルギー (XLE)】のピンポイント診断だ！\n本日は騰落率 +18.56% と跳ね上がっているが、建玉(OI)が -0.7% と減退している。【ショートカバー（空売りの買い戻し）】の傾向が極めて強い。買い戻し巡回後の押し戻しに警戒しろ！",
+      "TLT": "マスター、【米国20年超国債 (TLT)】のピンポイント診断だ！\n株価 -2.4% の下落に伴い建玉(OI)も -2.8% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。",
+      "SGOV": "マスター、【現金・短期債 (SGOV)】のピンポイント診断だ！\n株価 -2.32% の下落に伴い建玉(OI)も -2.5% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。",
+      "GLD": "マスター、【金 (Gold) (GLD)】のピンポイント診断だ！\n株価 -12.24% の下落に伴い建玉(OI)も -3.3% 減少。【ロングの利益確定・投げ売り】が進行している。悪材料というよりは過熱感の冷却フェーズだな。"
     },
     "sector_news": {
       "SOXX": [
         {
-          "title": "チップ株の反発により、市場はジェットコースターのような週を終えた",
+          "title": "チップ株の回復により、市場はジェットコースターの週を終えた",
           "original_title": "Markets close out a roller-coaster week as chip stocks rebound",
           "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html",
           "publisher": "Yahoo Finance Video"
@@ -4705,7 +4705,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "セクター最新情報: ハイテク株は金曜午後に上昇",
+          "title": "セクター最新情報: 金曜午後、ハイテク株が上昇",
           "original_title": "Sector Update: Tech Stocks Rise Friday Afternoon",
           "link": "https://finance.yahoo.com/technology/ai/articles/sector-tech-stocks-rise-friday-183630134.html",
           "publisher": "MT Newswires"
@@ -4755,7 +4755,7 @@
           "publisher": "Investing.com"
         },
         {
-          "title": "AI サイバー攻撃の需要を最もよく捕捉できるのは、ソフトウェアエクスポージャを持つどのファンドですか?",
+          "title": "AI サイバー攻撃の需要を最もよく捕らえられるのは、ソフトウェアエクスポージャを持つどのファンドでしょうか?",
           "original_title": "Which Funds With Software Exposure Best Capture AI Cyberattack Demand?",
           "link": "https://finance.yahoo.com/markets/stocks/articles/funds-software-exposure-best-capture-130810497.html",
           "publisher": "Simply Wall St."
@@ -4827,7 +4827,7 @@
       ],
       "XLF": [
         {
-          "title": "セクター最新情報: 午後遅くに金融株が上昇",
+          "title": "セクター最新情報：午後遅くに金融株が上昇",
           "original_title": "Sector Update: Financial Stocks Advance Late Afternoon",
           "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-afternoon-210055626.html",
           "publisher": "MT Newswires"
@@ -4851,7 +4851,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "XLFの6銀行は100万ドル当たり19万1000ドルの費用がかかる可能性がある",
+          "title": "XLFの6銀行は100万ドル当たり19万1000ドルのコストがかかる可能性がある",
           "original_title": "XLF's Six Banks Could Cost $191,000 Per $1 Million",
           "link": "https://www.trefis.com/stock/xlf/articles/635617/six-banks-could-take-191-000-of-each-1-million-in-xlf-all-at-once/2026-12-18",
           "publisher": "Trefis"
@@ -4941,7 +4941,7 @@
           "publisher": "MT Newswires"
         },
         {
-          "title": "2026 年に最高のパフォーマンスを発揮するセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
+          "title": "2026 年の最もパフォーマンスの高いセクターはこのセクターになると思われます。今後もアウトパフォームし続けることができるでしょうか?",
           "original_title": "It Looks Like This Will Be the Best-Performing Sector of 2026. Can It Continue to Outperform?",
           "link": "https://www.fool.com/investing/2026/12/18/it-looks-like-this-will-be-the-best-performing-sector-of-2026-can-it-continue-to-outperform/",
           "publisher": "Motley Fool"
@@ -4979,7 +4979,7 @@
           "publisher": "Barrons.com"
         },
         {
-          "title": "Coinbase、11のiShares ETFに関連付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに設定",
+          "title": "Coinbase、11のiShares ETFに紐付けられたトークンによりS&P 500、金、ビットコインETFのエクスポージャーをベースに",
           "original_title": "Coinbase Puts S&P 500, Gold and Bitcoin ETF Exposure on Base With Tokens Tied to 11 iShares ETFs",
           "link": "https://unchainedcrypto.com/coinbase-puts-sp-500-gold-and-bitcoin-etf-exposure-on-base-with-tokens-tied-to-11-ishares-etfs/",
           "publisher": "Unchained"
@@ -4987,7 +4987,7 @@
       ],
       "SGOV": [
         {
-          "title": "離婚調停で61歳の彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
+          "title": "離婚調停で61歳になった彼女に残ったのは45万ドル。それを毎月の小切手に変えるには3つの選択肢しかない",
           "original_title": "Her Divorce Settlement Left Her $450,000 at 61. Turning It Into a Monthly Check Comes Down to Three Choices",
           "link": "https://247wallst.com/personal-finance/2026/12/18/her-divorce-settlement-left-her-450000-at-61-turning-it-into-a-monthly-check-comes-down-to-three-choices/",
           "publisher": "24/7 Wall St."
@@ -4999,15 +4999,15 @@
           "publisher": "Trefis"
         },
         {
-          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
-          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
-          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
-          "publisher": "Trefis"
-        },
-        {
           "title": "62 歳または 70 歳の社会保障: 誰が待つべきですか?",
           "original_title": "Social Security At 62 Or 70: Who Should Wait?",
           "link": "https://www.trefis.com/stock/sgov/articles/635571/social-security-at-62-67-or-70-which-check-should-you-take/2026-12-18",
+          "publisher": "Trefis"
+        },
+        {
+          "title": "SCHDは200万ドルのIRAの最初のRMDをカバーできるか?",
+          "original_title": "Can SCHD Cover A $2 Million IRA's First RMD?",
+          "link": "https://www.trefis.com/stock/schd/articles/635512/how-much-must-you-withdraw-from-a-2-million-ira-at-73/2026-12-18",
           "publisher": "Trefis"
         },
         {
@@ -5025,7 +5025,7 @@
           "publisher": "24/7 Wall St."
         },
         {
-          "title": "利上げオッズが85％に達し、金の回復が鈍化",
+          "title": "利上げオッズが85%に達し、金の回復が鈍化",
           "original_title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
           "link": "https://finance.yahoo.com/markets/commodities/articles/golds-recovery-fades-rate-hike-133211162.html",
           "publisher": "GuruFocus.com"
