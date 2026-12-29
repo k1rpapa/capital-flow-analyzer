@@ -57958,5 +57958,509 @@
         "quality_label": "本物ロング"
       }
     }
+  },
+  "2026-12-29": {
+    "sectors": {
+      "SOXX": {
+        "name": "半導体・AI",
+        "price_change": 0.6,
+        "oi_change": 0.6,
+        "iv_change": 0.8,
+        "short_vol_ratio": 46.1,
+        "quality": "REAL_BUY",
+        "quality_label": "本物のロング（買い集め）",
+        "quality_color": "#10B981",
+        "estimated_flow": 1.08,
+        "components": [
+          "NVDA",
+          "AVGO",
+          "AMD",
+          "TSM"
+        ]
+      },
+      "XLK": {
+        "name": "メガテック・IT",
+        "price_change": -0.13,
+        "oi_change": 1.5,
+        "iv_change": -0.1,
+        "short_vol_ratio": 58.5,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.23,
+        "components": [
+          "AAPL",
+          "MSFT",
+          "NVDA",
+          "AVGO"
+        ]
+      },
+      "IGV": {
+        "name": "SaaS・ソフト",
+        "price_change": -0.63,
+        "oi_change": 3.0,
+        "iv_change": 3.4,
+        "short_vol_ratio": 52.1,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 1.13,
+        "components": [
+          "CRM",
+          "WDAY",
+          "DDOG",
+          "NET",
+          "TEAM"
+        ]
+      },
+      "XLV": {
+        "name": "ヘルスケア",
+        "price_change": -0.07,
+        "oi_change": 2.1,
+        "iv_change": 1.4,
+        "short_vol_ratio": 50.1,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.18,
+        "components": [
+          "LLY",
+          "UNH",
+          "JNJ",
+          "PFE"
+        ]
+      },
+      "XLP": {
+        "name": "生活必需品",
+        "price_change": 0.31,
+        "oi_change": 2.3,
+        "iv_change": 0.7,
+        "short_vol_ratio": 38.3,
+        "quality": "REAL_BUY",
+        "quality_label": "本物のロング（買い集め）",
+        "quality_color": "#10B981",
+        "estimated_flow": 0.56,
+        "components": [
+          "PG",
+          "COST",
+          "KO",
+          "PEP"
+        ]
+      },
+      "XLF": {
+        "name": "金融",
+        "price_change": -0.21,
+        "oi_change": 3.2,
+        "iv_change": 2.2,
+        "short_vol_ratio": 50.3,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.38,
+        "components": [
+          "JPM",
+          "BAC",
+          "BRK.B",
+          "C"
+        ]
+      },
+      "XLU": {
+        "name": "公益・電力インフラ",
+        "price_change": -0.14,
+        "oi_change": 2.8,
+        "iv_change": 3.2,
+        "short_vol_ratio": 53.7,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.25,
+        "components": [
+          "NEE",
+          "CEG",
+          "DUK",
+          "AEP"
+        ]
+      },
+      "IWM": {
+        "name": "中小型株",
+        "price_change": -0.32,
+        "oi_change": 2.4,
+        "iv_change": 2.5,
+        "short_vol_ratio": 55.0,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.58,
+        "components": [
+          "IWM"
+        ]
+      },
+      "XLE": {
+        "name": "エネルギー",
+        "price_change": 0.35,
+        "oi_change": 2.4,
+        "iv_change": 1.0,
+        "short_vol_ratio": 35.6,
+        "quality": "REAL_BUY",
+        "quality_label": "本物のロング（買い集め）",
+        "quality_color": "#10B981",
+        "estimated_flow": 0.63,
+        "components": [
+          "XOM",
+          "CVX",
+          "COP"
+        ]
+      },
+      "TLT": {
+        "name": "米国20年超国債",
+        "price_change": 0.0,
+        "oi_change": 1.0,
+        "iv_change": 3.4,
+        "short_vol_ratio": 48.7,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.18,
+        "components": [
+          "TLT"
+        ]
+      },
+      "SGOV": {
+        "name": "現金・短期債",
+        "price_change": 0.0,
+        "oi_change": 2.4,
+        "iv_change": 1.0,
+        "short_vol_ratio": 55.0,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 0.18,
+        "components": [
+          "SGOV"
+        ]
+      },
+      "GLD": {
+        "name": "金 (Gold)",
+        "price_change": -1.03,
+        "oi_change": 0.7,
+        "iv_change": -0.1,
+        "short_vol_ratio": 49.9,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート殺到",
+        "quality_color": "#EF4444",
+        "estimated_flow": 1.85,
+        "components": [
+          "GLD"
+        ]
+      }
+    },
+    "stocks": {
+      "NVDA": {
+        "sector": "XLK",
+        "price_change": 0.01,
+        "oi_change": 1.6,
+        "iv_change": 0.1,
+        "short_vol_ratio": 59.7,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "AVGO": {
+        "sector": "XLK",
+        "price_change": 1.44,
+        "oi_change": 1.6,
+        "iv_change": 0.9,
+        "short_vol_ratio": 59.3,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "AMD": {
+        "sector": "SOXX",
+        "price_change": 0.63,
+        "oi_change": 0.1,
+        "iv_change": 1.2,
+        "short_vol_ratio": 45.3,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "TSM": {
+        "sector": "SOXX",
+        "price_change": -0.02,
+        "oi_change": -0.3,
+        "iv_change": 0.8,
+        "short_vol_ratio": 44.3,
+        "quality": "LONG_UNWIND",
+        "quality_label": "利確・投げ"
+      },
+      "AAPL": {
+        "sector": "XLK",
+        "price_change": -0.55,
+        "oi_change": 0.9,
+        "iv_change": -0.1,
+        "short_vol_ratio": 57.5,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "MSFT": {
+        "sector": "XLK",
+        "price_change": -0.62,
+        "oi_change": 0.6,
+        "iv_change": -0.3,
+        "short_vol_ratio": 60.2,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "CRM": {
+        "sector": "IGV",
+        "price_change": -0.41,
+        "oi_change": 2.5,
+        "iv_change": 3.7,
+        "short_vol_ratio": 50.6,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "WDAY": {
+        "sector": "IGV",
+        "price_change": -0.41,
+        "oi_change": 3.5,
+        "iv_change": 2.5,
+        "short_vol_ratio": 50.3,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "DDOG": {
+        "sector": "IGV",
+        "price_change": -1.17,
+        "oi_change": 2.4,
+        "iv_change": 2.7,
+        "short_vol_ratio": 52.4,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "NET": {
+        "sector": "IGV",
+        "price_change": -0.78,
+        "oi_change": 2.0,
+        "iv_change": 3.1,
+        "short_vol_ratio": 53.0,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "TEAM": {
+        "sector": "IGV",
+        "price_change": -0.94,
+        "oi_change": 3.7,
+        "iv_change": 3.0,
+        "short_vol_ratio": 52.4,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "LLY": {
+        "sector": "XLV",
+        "price_change": -0.26,
+        "oi_change": 2.7,
+        "iv_change": 1.2,
+        "short_vol_ratio": 49.5,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "UNH": {
+        "sector": "XLV",
+        "price_change": 1.39,
+        "oi_change": 1.1,
+        "iv_change": 2.2,
+        "short_vol_ratio": 49.0,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
+      },
+      "JNJ": {
+        "sector": "XLV",
+        "price_change": 0.53,
+        "oi_change": 2.7,
+        "iv_change": 0.4,
+        "short_vol_ratio": 51.8,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "PFE": {
+        "sector": "XLV",
+        "price_change": 0.04,
+        "oi_change": 2.2,
+        "iv_change": 0.7,
+        "short_vol_ratio": 48.7,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "PG": {
+        "sector": "XLP",
+        "price_change": -0.65,
+        "oi_change": 2.6,
+        "iv_change": 1.6,
+        "short_vol_ratio": 38.6,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "COST": {
+        "sector": "XLP",
+        "price_change": 0.12,
+        "oi_change": 2.7,
+        "iv_change": 1.0,
+        "short_vol_ratio": 36.5,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "KO": {
+        "sector": "XLP",
+        "price_change": 0.84,
+        "oi_change": 1.9,
+        "iv_change": 0.8,
+        "short_vol_ratio": 39.9,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "PEP": {
+        "sector": "XLP",
+        "price_change": -0.42,
+        "oi_change": 2.4,
+        "iv_change": 1.6,
+        "short_vol_ratio": 36.3,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "JPM": {
+        "sector": "XLF",
+        "price_change": -0.03,
+        "oi_change": 3.1,
+        "iv_change": 2.5,
+        "short_vol_ratio": 48.4,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "BAC": {
+        "sector": "XLF",
+        "price_change": -0.46,
+        "oi_change": 3.3,
+        "iv_change": 1.2,
+        "short_vol_ratio": 51.1,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "BRK.B": {
+        "sector": "XLF",
+        "price_change": 0.23,
+        "oi_change": 3.3,
+        "iv_change": 2.4,
+        "short_vol_ratio": 51.9,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
+      },
+      "C": {
+        "sector": "XLF",
+        "price_change": -0.15,
+        "oi_change": 2.5,
+        "iv_change": 1.7,
+        "short_vol_ratio": 50.7,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "NEE": {
+        "sector": "XLU",
+        "price_change": 0.23,
+        "oi_change": 2.2,
+        "iv_change": 4.1,
+        "short_vol_ratio": 52.6,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
+      },
+      "CEG": {
+        "sector": "XLU",
+        "price_change": -1.99,
+        "oi_change": 3.2,
+        "iv_change": 3.3,
+        "short_vol_ratio": 54.9,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "DUK": {
+        "sector": "XLU",
+        "price_change": -0.03,
+        "oi_change": 3.3,
+        "iv_change": 3.8,
+        "short_vol_ratio": 54.6,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "AEP": {
+        "sector": "XLU",
+        "price_change": 0.13,
+        "oi_change": 2.4,
+        "iv_change": 3.9,
+        "short_vol_ratio": 53.1,
+        "quality": "SHORT_COVER",
+        "quality_label": "ショートカバー"
+      },
+      "IWM": {
+        "sector": "IWM",
+        "price_change": -0.32,
+        "oi_change": 1.9,
+        "iv_change": 2.2,
+        "short_vol_ratio": 54.5,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "XOM": {
+        "sector": "XLE",
+        "price_change": 0.77,
+        "oi_change": 3.0,
+        "iv_change": 1.6,
+        "short_vol_ratio": 36.2,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "CVX": {
+        "sector": "XLE",
+        "price_change": 1.66,
+        "oi_change": 1.8,
+        "iv_change": 0.3,
+        "short_vol_ratio": 36.6,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "COP": {
+        "sector": "XLE",
+        "price_change": 1.02,
+        "oi_change": 2.3,
+        "iv_change": 0.7,
+        "short_vol_ratio": 34.8,
+        "quality": "REAL_BUY",
+        "quality_label": "本物ロング"
+      },
+      "TLT": {
+        "sector": "TLT",
+        "price_change": 0.0,
+        "oi_change": 0.7,
+        "iv_change": 3.6,
+        "short_vol_ratio": 49.8,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "SGOV": {
+        "sector": "SGOV",
+        "price_change": 0.0,
+        "oi_change": 3.3,
+        "iv_change": 1.2,
+        "short_vol_ratio": 56.2,
+        "quality": "NEW_SHORT",
+        "quality_label": "新規ショート"
+      },
+      "GLD": {
+        "sector": "GLD",
+        "price_change": -1.03,
+        "oi_change": -0.2,
+        "iv_change": -0.9,
+        "short_vol_ratio": 48.4,
+        "quality": "LONG_UNWIND",
+        "quality_label": "利確・投げ"
+      }
+    }
   }
 }
